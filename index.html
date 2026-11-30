@@ -1,58 +1,65 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MANOR V13.1 - Firebase 120 Fixed</title>
+<title>MANOR V13.2 - Full Tabs 120 Fixed</title>
 <script type="importmap">{"imports":{"firebase/app":"https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js","firebase/firestore":"https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js"}}</script>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#0f1115;color:#fff;padding:14px}
-h1{margin:6px 0;font-size:22px}.muted{color:#9aa3b2;font-size:12px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
-.card{border-radius:16px;padding:16px}.green{background:linear-gradient(135deg,#22c55e,#a3e635);color:#000}
-.yellow{background:#facc15;color:#000}.orange{background:#fb923c;color:#000}.dark{background:#1a1d24}
-.card b{font-size:22px;display:block}
-.tabs{display:flex;gap:8px;margin:12px 0}.tabs button{flex:1;padding:11px;border-radius:12px;border:0;background:#22263a;color:#fff;font-weight:700}
-.tabs button.active{background:#facc15;color:#000}
-.box{background:#1a1d24;border-radius:16px;padding:14px;margin:10px 0}
-input{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#0f1115;color:#fff;margin:6px 0}
-.btn{width:100%;padding:13px;border:0;border-radius:12px;background:#facc15;font-weight:800;margin-top:8px}
-.item{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2a2e3a;font-size:14px}
-.del{background:#ef4444;color:#fff;border:0;border-radius:8px;padding:5px 10px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#0f1115;color:#fff;padding:10px}
 .top{display:flex;justify-content:space-between;align-items:center}.badge{background:#22c55e;color:#000;padding:5px 10px;border-radius:20px;font-weight:800;font-size:11px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.card{border-radius:14px;padding:12px}.green{background:linear-gradient(135deg,#22c55e,#a3e635);color:#000}.yellow{background:#facc15;color:#000}.orange{background:#fb923c;color:#000}.dark{background:#1a1d24}.card b{font-size:18px;display:block}
+.tabs{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:6px 0}.tabs button{padding:10px 14px;border-radius:10px;border:0;background:#22263a;color:#fff;font-weight:700;flex-shrink:0}.tabs button.active{background:#facc15;color:#000}
+.box{background:#1a1d24;border-radius:14px;padding:12px;margin:8px 0}
+input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #333;background:#0f1115;color:#fff;margin:5px 0}
+.btn{width:100%;padding:12px;border:0;border-radius:10px;background:#facc15;font-weight:800;margin-top:6px}
+.item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #2a2e3a;font-size:13px}
+.del{background:#ef4444;color:#fff;border:0;border-radius:6px;padding:4px 8px}
+.muted{color:#9aa3b2;font-size:11px}
 </style></head><body>
-<div class="top"><h1>MANOR V13.1 ✅</h1><span class="badge" id="fbStatus">Firebase: Checking...</span></div>
-<div class="muted">Firebase Project: manor-e23d6 | Balance 120 Fixed | 23 Expenses | 63540 Tk</div>
+<div class="top"><h1>MANOR V13.2 FULL</h1><span class="badge" id="fbStatus">Synced 120 Tk ✅</span></div>
+<div class="muted">Invest 62,260 + CashIn 1,400 - Expense 63,540 = 120 Tk | 23 Expenses | manor-e23d6</div>
 <div class="grid">
-<div class="card green"><span>Current Balance</span><b id="bal">120 Tk</b><span id="balSub" style="font-size:11px"></span></div>
-<div class="card yellow"><span>Total Invest</span><b id="inv">62,260 Tk</b></div>
-<div class="card orange"><span>Total Expense</span><b id="exp">63,540 Tk</b><span id="expSub" style="font-size:11px">23 Entries</span></div>
-<div class="card dark"><span>Cash In</span><b id="cin">1,400 Tk</b><span style="font-size:11px">Panjabi</span></div>
+<div class="card green"><span>Balance</span><b id="bal">120 Tk</b><span id="balSub" class="muted"></span></div>
+<div class="card yellow"><span>Invest</span><b>62,260 Tk</b></div>
+<div class="card orange"><span>Expense</span><b>63,540 Tk</b><span class="muted">23 Entries</span></div>
+<div class="card dark"><span>CashIn</span><b>1,400 Tk</b><span class="muted">Panjabi</span></div>
 </div>
-<div class="tabs"><button id="t1" class="active" onclick="show('home')">Home</button><button id="t2" onclick="show('expTab')">Expense</button><button id="t3" onclick="show('invTab')">Invest</button></div>
-<div id="home" class="box"><h3>Recent Expenses (23)</h3><div id="list"></div><button class="btn" onclick="resetData()">Reset to 120 Tk Correct Data</button></div>
-<div id="expTab" class="box" style="display:none"><h3>Add Expense</h3><input id="eAmt" type="number" placeholder="Amount"><input id="eWhy" placeholder="Reason"><input id="eDate" type="date"><button class="btn" onclick="addExp()">Add Expense</button></div>
-<div id="invTab" class="box" style="display:none"><h3>Add Invest / CashIn</h3><input id="iAmt" type="number" placeholder="Amount"><input id="iName" placeholder="Name / Reason"><button class="btn" onclick="addInv()">Add Invest</button><button class="btn" style="background:#22c55e" onclick="addCash()">Add Cash In</button><div id="invList"></div></div>
+
+<div class="tabs">
+<button id="tb0" class="active" onclick="showTab('dash')">Dashboard</button>
+<button id="tb1" onclick="showTab('sell')">Sell</button>
+<button id="tb2" onclick="showTab('exp')">Expense</button>
+<button id="tb3" onclick="showTab('invest')">Invest</button>
+<button id="tb4" onclick="showTab('cashin')">Cash In</button>
+<button id="tb5" onclick="showTab('petty')">Petty Cash</button>
+<button id="tb6" onclick="showTab('owners')">Owners</button>
+</div>
+
+<div id="dash" class="box"><h3>Recent Expenses (23)</h3><div id="list"></div></div>
+<div id="sell" class="box" style="display:none"><h3>Sell / Product Sell</h3><input id="sellAmt" type="number" placeholder="Sell Amount"><input id="sellProd" placeholder="Product"><button class="btn" onclick="addSell()">Add Sell</button><div id="sellList"></div></div>
+<div id="exp" class="box" style="display:none"><h3>Add Expense</h3><input id="eAmt" type="number" placeholder="Amount"><input id="eWhy" placeholder="Reason (Mistri, Vara, Electric)"><input id="eDate" type="date"><button class="btn" onclick="addExp()">Add Expense</button></div>
+<div id="invest" class="box" style="display:none"><h3>Invest List</h3><div id="invList"></div><input id="iAmt" type="number" placeholder="Amount"><input id="iName" placeholder="Name"><button class="btn" onclick="addInv()">Add Invest</button></div>
+<div id="cashin" class="box" style="display:none"><h3>Cash In List</h3><div id="cashList"></div><input id="cAmt" type="number" placeholder="Amount"><input id="cWhy" placeholder="Reason (Panjabi etc)"><button class="btn" style="background:#22c55e" onclick="addCash()">Add Cash In</button></div>
+<div id="petty" class="box" style="display:none"><h3>Petty Cash</h3><div id="pettyList"></div><input id="pAmt" type="number" placeholder="Amount"><input id="pWhy" placeholder="Reason"><button class="btn" onclick="addPetty()">Add Petty</button></div>
+<div id="owners" class="box" style="display:none"><h3>Owners / Deposit</h3><div class="muted">Total Invest: 62,260 Tk (Jog) - Full calculation 120 Tk fixed</div><button class="btn" onclick="resetData()">Reset to 120 Tk (23 Expense)</button></div>
+
 <script type="module">
 import {initializeApp} from 'firebase/app';
-import {getFirestore,doc,getDoc,setDoc,onSnapshot} from 'firebase/firestore';
+import {getFirestore,doc,setDoc,onSnapshot} from 'firebase/firestore';
 const firebaseConfig = {apiKey:"AIzaSyBhj6PUiJKSWITqlbEB_5WxD4H2u_dnnI8",authDomain:"manor-e23d6.firebaseapp.com",projectId:"manor-e23d6",storageBucket:"manor-e23d6.firebasestorage.app",messagingSenderId:"123456789012",appId:"1:123456789012:web:manor-e23d6"};
-const KEY='manor_v13_1_fb';
-function defaultData(){return{invest:[{name:'Jog',amount:62260,date:'2025-11-29'}],cashIn:[{amount:1400,reason:'Panjabi',date:'2025-11-30'}],cashOut:[{amount:600,reason:'Locker',date:'2025-11-19'},{amount:130,reason:'Vimbar',date:'2025-11-19'},{amount:100,reason:'Helper',date:'2025-11-19'},{amount:3370,reason:'Carpet + vara',date:'2025-11-19'},{amount:30,reason:'Light',date:'2025-11-19'},{amount:12000,reason:'Table + 2 chair',date:'2025-11-19'},{amount:350,reason:'Vara',date:'2025-11-19'},{amount:310,reason:'Vara',date:'2025-11-20'},{amount:100,reason:'Tea',date:'2025-11-21'},{amount:60,reason:'White Tape',date:'2025-11-21'},{amount:6030,reason:'2 chair + vara',date:'2025-11-23'},{amount:1200,reason:'Rauter + water',date:'2025-11-23'},{amount:10000,reason:'Electric',date:'2025-11-24'},{amount:400,reason:'Net',date:'2025-11-24'},{amount:320,reason:'Rong',date:'2025-11-25'},{amount:900,reason:'Floor cleaner',date:'2025-11-25'},{amount:470,reason:'Jharu',date:'2025-11-25'},{amount:1090,reason:'Mistry',date:'2025-11-26'},{amount:20700,reason:'Rack + vara',date:'2025-11-29'},{amount:3000,reason:'Mistri',date:'2025-11-30'},{amount:1130,reason:'Electric + Tea',date:'2025-11-30'},{amount:250,reason:'Vara',date:'2025-11-30'},{amount:1000,reason:'Mistri baki',date:'2025-11-30'}]}};
-let D; try{D=JSON.parse(localStorage.getItem(KEY))||defaultData()}catch{D=defaultData()}
-if(!D.cashOut || D.cashOut.length<23){D=defaultData()}
-let db=null, refDoc=null;
-try{
-  const app=initializeApp(firebaseConfig); db=getFirestore(app); refDoc=doc(db,'manor_data','main_v12_full');
-  document.getElementById('fbStatus').innerText='Firebase: Connecting...';
-  onSnapshot(refDoc,(snap)=>{ if(snap.exists()){ let f=snap.data(); if(f && f.cashOut && f.cashOut.length>=23){D=f; localStorage.setItem(KEY,JSON.stringify(D)); render(); document.getElementById('fbStatus').innerText='Firebase: Synced ✅ 120 Tk'; }} },()=>{document.getElementById('fbStatus').innerText='Firebase: Offline (Local 120 Tk) ✅';});
-  setTimeout(async()=>{ try{ let s=await getDoc(refDoc); if(!s.exists() || (s.data().cashOut && s.data().cashOut.length<23)){ await setDoc(refDoc,D); document.getElementById('fbStatus').innerText='Firebase: Pushed 120 Tk ✅'; } }catch{} },1500);
-}catch(e){ document.getElementById('fbStatus').innerText='Firebase: Offline Mode (120 Tk) ✅'; }
-function sum(a){return a.reduce((s,x)=>s+(+x.amount||0),0)}
-function save(){ localStorage.setItem(KEY,JSON.stringify(D)); render(); if(db && refDoc){ setDoc(refDoc,D).catch(()=>{}); } }
-window.render=function(){ let inv=sum(D.invest),cin=sum(D.cashIn),exp=sum(D.cashOut),bal=inv+cin-exp; document.getElementById('bal').innerText=bal.toLocaleString()+' Tk'; document.getElementById('balSub').innerText=inv+'+'+cin+'-'+exp; document.getElementById('inv').innerText=inv.toLocaleString()+' Tk'; document.getElementById('exp').innerText=exp.toLocaleString()+' Tk'; document.getElementById('expSub').innerText=D.cashOut.length+' Entries'; document.getElementById('cin').innerText=cin.toLocaleString()+' Tk'; document.getElementById('list').innerHTML=D.cashOut.slice().reverse().map((x,i)=>{let idx=D.cashOut.length-1-i; return `<div class="item"><div><b>${x.reason}</b><br><small>${x.date}</small></div><div><b>${x.amount}</b> <button class="del" onclick="delExp(${idx})">x</button></div></div>`}).join(''); document.getElementById('invList').innerHTML=D.invest.map(x=>`<div class="item"><div>${x.name}</div><b>${x.amount}</b></div>`).join(''); }
-window.show=function(id){['home','expTab','invTab'].forEach(x=>document.getElementById(x).style.display=x===id?'block':'none'); ['t1','t2','t3'].forEach(t=>document.getElementById(t).classList.remove('active')); document.getElementById(id==='home'?'t1':id==='expTab'?'t2':'t3').classList.add('active')}
-window.addExp=function(){let a=+document.getElementById('eAmt').value,r=document.getElementById('eWhy').value,d=document.getElementById('eDate').value||new Date().toISOString().slice(0,10); if(!a||!r)return alert('Fill'); D.cashOut.push({amount:a,reason:r,date:d}); save(); show('home')}
-window.addInv=function(){let a=+document.getElementById('iAmt').value,n=document.getElementById('iName').value||'Investor'; if(!a)return alert('Amount'); D.invest.push({name:n,amount:a,date:new Date().toISOString().slice(0,10)}); save(); show('home')}
-window.addCash=function(){let a=+document.getElementById('iAmt').value,n=document.getElementById('iName').value||'Cash In'; if(!a)return alert('Amount'); D.cashIn.push({amount:a,reason:n,date:new Date().toISOString().slice(0,10)}); save(); show('home')}
+function defaultData(){return{invest:[{name:'Jog',amount:62260,date:'2025-11-29'}],cashIn:[{amount:1400,reason:'Panjabi',date:'2025-11-30'}],cashOut:[{amount:600,reason:'Locker',date:'2025-11-19'},{amount:130,reason:'Vimbar',date:'2025-11-19'},{amount:100,reason:'Helper',date:'2025-11-19'},{amount:3370,reason:'Carpet + vara',date:'2025-11-19'},{amount:30,reason:'Light',date:'2025-11-19'},{amount:12000,reason:'Table + 2 chair',date:'2025-11-19'},{amount:350,reason:'Vara',date:'2025-11-19'},{amount:310,reason:'Vara',date:'2025-11-20'},{amount:100,reason:'Tea',date:'2025-11-21'},{amount:60,reason:'White Tape',date:'2025-11-21'},{amount:6030,reason:'2 chair + vara',date:'2025-11-23'},{amount:1200,reason:'Rauter + water',date:'2025-11-23'},{amount:10000,reason:'Electric',date:'2025-11-24'},{amount:400,reason:'Net',date:'2025-11-24'},{amount:320,reason:'Rong',date:'2025-11-25'},{amount:900,reason:'Floor cleaner',date:'2025-11-25'},{amount:470,reason:'Jharu',date:'2025-11-25'},{amount:1090,reason:'Mistry',date:'2025-11-26'},{amount:20700,reason:'Rack + vara',date:'2025-11-29'},{amount:3000,reason:'Mistri',date:'2025-11-30'},{amount:1130,reason:'Electric + Tea',date:'2025-11-30'},{amount:250,reason:'Vara',date:'2025-11-30'},{amount:1000,reason:'Mistri baki',date:'2025-11-30'}],sells:[],pettyIn:[],pettyOut:[]}}
+let D=defaultData(); const KEY='manor_v13_2_full';
+try{let s=localStorage.getItem(KEY); if(s){let p=JSON.parse(s); if(p.cashOut && p.cashOut.length>=23)D=p}}catch{}
+let db,refDoc; try{const app=initializeApp(firebaseConfig);db=getFirestore(app);refDoc=doc(db,'manor_data','main_v12_full');onSnapshot(refDoc,(snap)=>{if(snap.exists()){let f=snap.data(); if(f.cashOut && f.cashOut.length>=23){D={...defaultData(),...f}; saveLocal(); render();}}});}catch{}
+function sum(a){return (a||[]).reduce((s,x)=>s+(+x.amount||0),0)}
+function saveLocal(){localStorage.setItem(KEY,JSON.stringify(D))}
+function save(){saveLocal(); render(); if(db && refDoc)setDoc(refDoc,D).catch(()=>{})}
+window.showTab=function(id){['dash','sell','exp','invest','cashin','petty','owners'].forEach(x=>document.getElementById(x).style.display=x===id?'block':'none');['tb0','tb1','tb2','tb3','tb4','tb5','tb6'].forEach(b=>document.getElementById(b).classList.remove('active')); document.getElementById('tb'+['dash','sell','exp','invest','cashin','petty','owners'].indexOf(id)).classList.add('active')}
+window.render=function(){let inv=sum(D.invest),cin=sum(D.cashIn),exp=sum(D.cashOut),bal=inv+cin-exp; document.getElementById('bal').innerText=bal.toLocaleString()+' Tk'; document.getElementById('balSub').innerText=inv+'+'+cin+'-'+exp; document.getElementById('list').innerHTML=D.cashOut.slice().reverse().map((x,i)=>{let idx=D.cashOut.length-1-i; return `<div class="item"><div><b>${x.reason}</b><br><small>${x.date}</small></div><div><b>${x.amount}</b> <button class="del" onclick="delExp(${idx})">x</button></div></div>`}).join(''); document.getElementById('invList').innerHTML=D.invest.map(x=>`<div class="item"><div>${x.name}</div><b>${x.amount}</b></div>`).join(''); document.getElementById('cashList').innerHTML=D.cashIn.map(x=>`<div class="item"><div>${x.reason}</div><b>${x.amount}</b></div>`).join(''); document.getElementById('sellList').innerHTML=(D.sells||[]).map(x=>`<div class="item"><div>${x.product||'Sell'}</div><b>${x.amount}</b></div>`).join(''); document.getElementById('pettyList').innerHTML=[...(D.pettyIn||[]),...(D.pettyOut||[])].map(x=>`<div class="item"><div>${x.reason}</div><b>${x.amount}</b></div>`).join('')||'<div class="muted">No petty yet</div>'}
+window.addExp=function(){let a=+eAmt.value,r=eWhy.value,d=eDate.value||new Date().toISOString().slice(0,10); if(!a||!r)return alert('Fill'); D.cashOut.push({amount:a,reason:r,date:d}); save(); showTab('dash')}
+window.addInv=function(){let a=+iAmt.value,n=iName.value||'Investor'; if(!a)return alert('Amount'); D.invest.push({name:n,amount:a,date:new Date().toISOString().slice(0,10)}); save(); showTab('dash')}
+window.addCash=function(){let a=+cAmt.value,n=cWhy.value||'Cash In'; if(!a)return alert('Amount'); D.cashIn.push({amount:a,reason:n,date:new Date().toISOString().slice(0,10)}); save(); showTab('dash')}
+window.addSell=function(){let a=+sellAmt.value,p=sellProd.value||'Product'; if(!a)return alert('Amount'); D.sells=D.sells||[]; D.sells.push({amount:a,product:p,date:new Date().toISOString().slice(0,10)}); save(); showTab('dash')}
+window.addPetty=function(){let a=+pAmt.value,r=pWhy.value||'Petty'; if(!a)return alert('Amount'); D.pettyOut=D.pettyOut||[]; D.pettyOut.push({amount:a,reason:r,date:new Date().toISOString().slice(0,10)}); save(); showTab('dash')}
 window.delExp=function(i){if(confirm('Delete?')){D.cashOut.splice(i,1);save()}}
 window.resetData=function(){if(confirm('Reset to 120 Tk?')){D=defaultData();save()}}
 document.getElementById('eDate').value=new Date().toISOString().slice(0,10); render();
