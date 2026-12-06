@@ -1,269 +1,269 @@
-!DOCTYPE html
-html lang=bn
-head
-meta charset=UTF-8
-meta name=viewport content=width=device-width, initial-scale=1.0
-titleManor V13.4 - Expense Date Wise + Big Expensetitle
-link href=httpsfonts.googleapis.comcss2family=Cinzelwght@900&family=Outfitwght@400;700;900&display=swap rel=stylesheet
-style
-{box-sizingborder-box;margin0;padding0}body{font-familyOutfit,sans-serif;background#F8FAFC;color#111}.splash{height100vh;displayflex;flex-directioncolumn;align-itemscenter;justify-contentcenter;backgroundlinear-gradient(135deg,#EF4444 0%,#F59E0B 25%,#10B981 50%,#06B6D4 75%,#8B5CF6 100%);cursorpointer;color#fff}.logo{font-familyCinzel;font-size62px;letter-spacing12px;color#fff;text-shadow0 3px 0 rgba(0,0,0,.3);font-weight900;text-aligncenter}.enter-btn{margin-top36px;background#fff;color#111;padding18px 44px;border-radius40px;font-weight900;font-size19px;box-shadow0 8px 0 #111;bordernone;cursorpointer}.page{displaynone;padding16px;min-height100vh;background#F8FAFC}.back{background#111;color#fff;padding10px 18px;border-radius20px;margin-bottom12px;cursorpointer;font-weight800;bordernone}.box{background#fff;border2px solid #E2E8F0;border-radius18px;padding14px;displayflex;gap12px;align-itemscenter;margin-bottom12px;box-shadow0 2px 10px rgba(0,0,0,.06)}.box-col{flex-directioncolumn;align-itemsstretch}.box-info{flex1}.btn{bordernone;padding13px 18px;border-radius14px;font-weight900;cursorpointer;width100%;margin-top8px;color#fff}.btn-sm{padding8px 14px;border-radius10px;bordernone;margin-right6px;font-size13px;cursorpointer;font-weight800;color#fff}.hisab-card{border-radius18px;padding16px;margin-bottom12px;color#fff;font-weight800}.grid{displaygrid;grid-template-columns1fr 1fr;gap14px;margin-top18px}.card-ui{border-radius18px;padding18px 14px;min-height130px;displayflex;flex-directioncolumn;justify-contentspace-between;cursorpointer;color#fff;font-weight900;box-shadow0 4px 12px rgba(0,0,0,.12)}.cash-main{border-radius20px;padding20px;text-aligncenter;color#000!important;font-weight900;background#FBBF24!important;box-shadow0 6px 0 #B45309}.pct-bar{height10px;border-radius20px;background#E2E8F0;overflowhidden;margin-top8px}.pct-fill{height100%;border-radius20px}input,select{width100%;padding12px;border-radius12px;border2px solid #E2E8F0;background#fff;font-weight700;margin-bottom8px;font-familyOutfit}textarea{width100%;padding12px;border-radius12px;border2px solid #E2E8F0;min-height200px;displaynone}.owner-card{background#fff;border-radius16px;padding14px;margin-bottom12px;border-left8px solid #EF4444;box-shadow0 2px 10px rgba(0,0,0,.06)}.switch{displayflex;justify-contentspace-between;align-itemscenter;padding12px 0;border-bottom1px solid #F1F5F9;width100%;font-weight700}.toggle{width52px;height28px;background#E2E8F0;border-radius20px;positionrelative;cursorpointer}.toggle.on{background#111}.toggle-dot{width22px;height22px;background#fff;border-radius50%;positionabsolute;top3px;left3px;transition.2s}.toggle.on .toggle-dot{left27px}table{width100%;border-collapsecollapse;background#fff;border-radius12px;overflowhidden}th,td{border2px solid #E2E8F0;padding10px;text-aligncenter;font-weight700;font-size13px}th{background#111;color#fff}.tag-loss{background#EF4444;color#fff;padding4px 8px;border-radius8px;font-size11px}.tag-profit{background#10B981;color#fff;padding4px 8px;border-radius8px;font-size11px}.bill-input-label{font-weight800;font-size14px;margin-top10px;margin-bottom4px;displayblock}h2{margin12px 0}h3{margin10px 0}.filter-row{displayflex;gap8px}.filter-row select,.filter-row input{flex1}.tab-btn{flex1;padding12px;bordernone;border-radius12px;font-weight900;cursorpointer;background#E2E8F0;color#111}.tab-btn.active{background#111;color#fff}.tab-btn.big-active{background#EF4444;color#fff}.big-card{border2px solid #EF4444!important;background#FEF2F2!important}
-style
-head
-body
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manor V13.4 - Expense Date Wise + Big Expense</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@900&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Outfit,sans-serif;background:#F8FAFC;color:#111}.splash{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#EF4444 0%,#F59E0B 25%,#10B981 50%,#06B6D4 75%,#8B5CF6 100%);cursor:pointer;color:#fff}.logo{font-family:Cinzel;font-size:62px;letter-spacing:12px;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.3);font-weight:900;text-align:center}.enter-btn{margin-top:36px;background:#fff;color:#111;padding:18px 44px;border-radius:40px;font-weight:900;font-size:19px;box-shadow:0 8px 0 #111;border:none;cursor:pointer}.page{display:none;padding:16px;min-height:100vh;background:#F8FAFC}.back{background:#111;color:#fff;padding:10px 18px;border-radius:20px;margin-bottom:12px;cursor:pointer;font-weight:800;border:none}.box{background:#fff;border:2px solid #E2E8F0;border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,.06)}.box-col{flex-direction:column;align-items:stretch}.box-info{flex:1}.btn{border:none;padding:13px 18px;border-radius:14px;font-weight:900;cursor:pointer;width:100%;margin-top:8px;color:#fff}.btn-sm{padding:8px 14px;border-radius:10px;border:none;margin-right:6px;font-size:13px;cursor:pointer;font-weight:800;color:#fff}.hisab-card{border-radius:18px;padding:16px;margin-bottom:12px;color:#fff;font-weight:800}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.card-ui{border-radius:18px;padding:18px 14px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;color:#fff;font-weight:900;box-shadow:0 4px 12px rgba(0,0,0,.12)}.cash-main{border-radius:20px;padding:20px;text-align:center;color:#000!important;font-weight:900;background:#FBBF24!important;box-shadow:0 6px 0 #B45309}.pct-bar{height:10px;border-radius:20px;background:#E2E8F0;overflow:hidden;margin-top:8px}.pct-fill{height:100%;border-radius:20px}input,select{width:100%;padding:12px;border-radius:12px;border:2px solid #E2E8F0;background:#fff;font-weight:700;margin-bottom:8px;font-family:Outfit}textarea{width:100%;padding:12px;border-radius:12px;border:2px solid #E2E8F0;min-height:200px;display:none}.owner-card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;border-left:8px solid #EF4444;box-shadow:0 2px 10px rgba(0,0,0,.06)}.switch{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #F1F5F9;width:100%;font-weight:700}.toggle{width:52px;height:28px;background:#E2E8F0;border-radius:20px;position:relative;cursor:pointer}.toggle.on{background:#111}.toggle-dot{width:22px;height:22px;background:#fff;border-radius:50%;position:absolute;top:3px;left:3px;transition:.2s}.toggle.on .toggle-dot{left:27px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{border:2px solid #E2E8F0;padding:10px;text-align:center;font-weight:700;font-size:13px}th{background:#111;color:#fff}.tag-loss{background:#EF4444;color:#fff;padding:4px 8px;border-radius:8px;font-size:11px}.tag-profit{background:#10B981;color:#fff;padding:4px 8px;border-radius:8px;font-size:11px}.bill-input-label{font-weight:800;font-size:14px;margin-top:10px;margin-bottom:4px;display:block}h2{margin:12px 0}h3{margin:10px 0}.filter-row{display:flex;gap:8px}.filter-row select,.filter-row input{flex:1}.tab-btn{flex:1;padding:12px;border:none;border-radius:12px;font-weight:900;cursor:pointer;background:#E2E8F0;color:#111}.tab-btn.active{background:#111;color:#fff}.tab-btn.big-active{background:#EF4444;color:#fff}.big-card{border:2px solid #EF4444!important;background:#FEF2F2!important}
+</style>
+</head>
+<body>
 
-div id=splash class=splash onclick=goDash()
-  div class=logoMANORdiv
-  div style=font-weight800;letter-spacing2px;margin-top10pxMANOR ENTER →div
-  button class=enter-btnENTER →button
-  div style=margin-top14px;font-size13px id=fbStatusLoading...div
-div
+<div id="splash" class="splash" onclick="goDash()">
+  <div class="logo">MANOR</div>
+  <div style="font-weight:800;letter-spacing:2px;margin-top:10px">MANOR ENTER →</div>
+  <button class="enter-btn">ENTER →</button>
+  <div style="margin-top:14px;font-size:13px" id="fbStatus">Loading...</div>
+</div>
 
-div id=dash class=page
-  h2MANOR 👑 span style=font-size14pxGuest  Adminspanh2
-  div id=hisabBoxdiv
-  div class=boxdiv class=box-infob👥 Total Invest - Investorbbrspan id=dashInvestTotalspanbrsmall id=dashInvestDetailsmalldivdiv
-  div class=boxdiv class=box-infob💰 Remaining Balancebbrspan id=dashRemainingspandivdiv
-  div class=box style=border-left6px solid #EF4444div class=box-infob🚨 Big Expense Check - 20000+ Tkbbrspan id=dashBigExpensespandivbutton class=btn-sm style=background#EF4444 onclick=openPage('earn');setExpenseTab('big')View →buttondiv
-  div class=grid
-    div class=card-ui style=background#EF4444 onclick=openPage('hisab')🧾brCalculationdiv
-    div class=card-ui style=background#F59E0B onclick=openPage('invest')👥brInvestdiv
-    div class=card-ui style=background#0D9488 onclick=openPage('earn')💰brEarn & Expensesdiv
-    div class=card-ui style=background#7C3AED onclick=openPage('sell')🛍️brSelldiv
-    div class=card-ui style=background#EC4899 onclick=openPage('products')👔brProductsdiv
-    div class=card-ui style=background#10B981 onclick=openPage('report')📉brSell Reportdiv
-    div class=card-ui style=background#3B82F6 onclick=openPage('stock')📦brStockdiv
-    div class=card-ui style=background#111 onclick=openPage('settings')⚙️brSettingsdiv
-  div
-div
+<div id="dash" class="page">
+  <h2>MANOR 👑 <span style="font-size:14px">Guest / Admin</span></h2>
+  <div id="hisabBox"></div>
+  <div class="box"><div class="box-info"><b>👥 Total Invest - Investor</b><br><span id="dashInvestTotal"></span><br><small id="dashInvestDetail"></small></div></div>
+  <div class="box"><div class="box-info"><b>💰 Remaining Balance</b><br><span id="dashRemaining"></span></div></div>
+  <div class="box" style="border-left:6px solid #EF4444"><div class="box-info"><b>🚨 Big Expense Check - 20000+ Tk</b><br><span id="dashBigExpense"></span></div><button class="btn-sm" style="background:#EF4444" onclick="openPage('earn');setExpenseTab('big')">View →</button></div>
+  <div class="grid">
+    <div class="card-ui" style="background:#EF4444" onclick="openPage('hisab')">🧾<br>Calculation</div>
+    <div class="card-ui" style="background:#F59E0B" onclick="openPage('invest')">👥<br>Invest</div>
+    <div class="card-ui" style="background:#0D9488" onclick="openPage('earn')">💰<br>Earn & Expenses</div>
+    <div class="card-ui" style="background:#7C3AED" onclick="openPage('sell')">🛍️<br>Sell</div>
+    <div class="card-ui" style="background:#EC4899" onclick="openPage('products')">👔<br>Products</div>
+    <div class="card-ui" style="background:#10B981" onclick="openPage('report')">📉<br>Sell Report</div>
+    <div class="card-ui" style="background:#3B82F6" onclick="openPage('stock')">📦<br>Stock</div>
+    <div class="card-ui" style="background:#111" onclick="openPage('settings')">⚙️<br>Settings</div>
+  </div>
+</div>
 
-div id=p-hisab class=pagebutton class=back onclick=goDash()← Backbuttonh2🧾 Calculationh2div id=hisabDetailBoxdivdiv
+<div id="p-hisab" class="page"><button class="back" onclick="goDash()">← Back</button><h2>🧾 Calculation</h2><div id="hisabDetailBox"></div></div>
 
-div id=p-invest class=pagebutton class=back onclick=goDash()← Backbuttonh2👥 Invest - Click Name to Add More Moneyh2
-div id=ownerListdiv
-div class=box box-colh3➕ Add New Investor  Add Moreh3
-select id=oSelectoption value=Select Investoroptionoption value=Md.Mostofa JamalMd.Mostofa Jamaloptionoption value=Md.Raihan MahmudMd.Raihan Mahmudoptionoption value=Md.Riazul HasanMd.Riazul Hasanoptionoption value=NEW+ New Investoroptionselect
-input id=oName placeholder=New Investor Name style=displaynone
-input id=oAmt type=number placeholder=Amountinput id=oDate type=date
-button class=btn style=background#EF4444 onclick=addOwner()➕ Add Invest - Auto % Updatebuttondiv
-div class=box box-col style=border2px solid #FCA5A5h3➖ Deduct Invest - Vul Hole Kataoh3
-select id=dSelectoption value=Select Investoroptionoption value=Md.Mostofa JamalMd.Mostofa Jamaloptionoption value=Md.Raihan MahmudMd.Raihan Mahmudoptionoption value=Md.Riazul HasanMd.Riazul Hasanoptionselect
-input id=dAmt type=number placeholder=Koto Taka Katbainput id=dDate type=dateinput id=dReason placeholder=Reason - e.g Vul kore beshi add hoise
-button class=btn style=background#111 onclick=deductInvestManual()➖ Deduct Investbuttondiv
-div class=box box-colh3📅 Invest History - Date Wiseh3
-div class=filter-rowselect id=histFilterName onchange=render()option value=ALLAll Investoroptionoption value=Md.Mostofa JamalMd.Mostofa Jamaloptionoption value=Md.Raihan MahmudMd.Raihan Mahmudoptionoption value=Md.Riazul HasanMd.Riazul Hasanoptionselectinput id=histFilterDate type=date onchange=render()div
-button class=btn-sm style=background#111 onclick=clearHistFilter()Clear Filterbuttondiv id=histSummary style=margin-top10px;font-weight800divdiv id=investHistList style=margin-top10pxdivdivdiv
+<div id="p-invest" class="page"><button class="back" onclick="goDash()">← Back</button><h2>👥 Invest - Click Name to Add More Money</h2>
+<div id="ownerList"></div>
+<div class="box box-col"><h3>➕ Add New Investor / Add More</h3>
+<select id="oSelect"><option value="">Select Investor</option><option value="Md.Mostofa Jamal">Md.Mostofa Jamal</option><option value="Md.Raihan Mahmud">Md.Raihan Mahmud</option><option value="Md.Riazul Hasan">Md.Riazul Hasan</option><option value="NEW">+ New Investor</option></select>
+<input id="oName" placeholder="New Investor Name" style="display:none">
+<input id="oAmt" type="number" placeholder="Amount"><input id="oDate" type="date">
+<button class="btn" style="background:#EF4444" onclick="addOwner()">➕ Add Invest - Auto % Update</button></div>
+<div class="box box-col" style="border:2px solid #FCA5A5"><h3>➖ Deduct Invest - Vul Hole Katao</h3>
+<select id="dSelect"><option value="">Select Investor</option><option value="Md.Mostofa Jamal">Md.Mostofa Jamal</option><option value="Md.Raihan Mahmud">Md.Raihan Mahmud</option><option value="Md.Riazul Hasan">Md.Riazul Hasan</option></select>
+<input id="dAmt" type="number" placeholder="Koto Taka Katba?"><input id="dDate" type="date"><input id="dReason" placeholder="Reason - e.g Vul kore beshi add hoise">
+<button class="btn" style="background:#111" onclick="deductInvestManual()">➖ Deduct Invest</button></div>
+<div class="box box-col"><h3>📅 Invest History - Date Wise</h3>
+<div class="filter-row"><select id="histFilterName" onchange="render()"><option value="ALL">All Investor</option><option value="Md.Mostofa Jamal">Md.Mostofa Jamal</option><option value="Md.Raihan Mahmud">Md.Raihan Mahmud</option><option value="Md.Riazul Hasan">Md.Riazul Hasan</option></select><input id="histFilterDate" type="date" onchange="render()"></div>
+<button class="btn-sm" style="background:#111" onclick="clearHistFilter()">Clear Filter</button><div id="histSummary" style="margin-top:10px;font-weight:800"></div><div id="investHistList" style="margin-top:10px"></div></div></div>
 
-!-- EARN & EXPENSES - UPDATED --
-div id=p-earn class=pagebutton class=back onclick=goDash()← Backbuttonh2💰 Earn & Expensesh2
-div class=box box-colh3🏠 Monthly Bills - Ek Sathe Addh3
-label class=bill-input-labelMonthly Rentlabelinput id=billRent type=number placeholder=Rent
-label class=bill-input-labelElectricity Billlabelinput id=billElec type=number placeholder=Electricity
-label class=bill-input-labelNet Billlabelinput id=billNet type=number placeholder=Net
-label class=bill-input-labelOthers Billlabelinput id=billOthers type=number placeholder=Others
-label class=bill-input-labelDatelabelinput id=billDate type=datediv id=billTotal style=font-weight900Total Monthly Bills 0 Tkdiv
-button class=btn style=background#0D9488 onclick=addMonthlyBills()+ Add All Monthly Billsbuttondiv
-div class=box box-colh3📊 Total Expense Summaryh3div id=expenseSummarydivdiv
-div class=box box-colh3➕ Add New Expenseh3
-select id=expTypeoptionFixedAsset (Table, Chair, Carpet)optionoptionDaily (Vara, Light, Tea)optionoptionMonthly RentoptionoptionElectricity BilloptionoptionNet BilloptionoptionOthers Billoptionselect
-input id=outAmt type=number placeholder=Amountinput id=outR placeholder=Reasoninput id=outDate type=date
-button class=btn style=background#111 onclick=addOut()➖ Add Expense - Auto Remainingbuttondiv
+<!-- EARN & EXPENSES - UPDATED -->
+<div id="p-earn" class="page"><button class="back" onclick="goDash()">← Back</button><h2>💰 Earn & Expenses</h2>
+<div class="box box-col"><h3>🏠 Monthly Bills - Ek Sathe Add</h3>
+<label class="bill-input-label">Monthly Rent</label><input id="billRent" type="number" placeholder="Rent">
+<label class="bill-input-label">Electricity Bill</label><input id="billElec" type="number" placeholder="Electricity">
+<label class="bill-input-label">Net Bill</label><input id="billNet" type="number" placeholder="Net">
+<label class="bill-input-label">Others Bill</label><input id="billOthers" type="number" placeholder="Others">
+<label class="bill-input-label">Date</label><input id="billDate" type="date"><div id="billTotal" style="font-weight:900">Total Monthly Bills: 0 Tk</div>
+<button class="btn" style="background:#0D9488" onclick="addMonthlyBills()">+ Add All Monthly Bills</button></div>
+<div class="box box-col"><h3>📊 Total Expense Summary</h3><div id="expenseSummary"></div></div>
+<div class="box box-col"><h3>➕ Add New Expense</h3>
+<select id="expType"><option>FixedAsset (Table, Chair, Carpet)</option><option>Daily (Vara, Light, Tea)</option><option>Monthly Rent</option><option>Electricity Bill</option><option>Net Bill</option><option>Others Bill</option></select>
+<input id="outAmt" type="number" placeholder="Amount"><input id="outR" placeholder="Reason"><input id="outDate" type="date">
+<button class="btn" style="background:#111" onclick="addOut()">➖ Add Expense - Auto Remaining</button></div>
 
-!-- EXPENSE TABS --
-div class=box box-colh3🧾 Expense Listh3
-div style=displayflex;gap8px;margin-bottom10px
-button id=tabAll class=tab-btn active onclick=setExpenseTab('all')📋 All Expensebutton
-button id=tabDate class=tab-btn onclick=setExpenseTab('date')📅 Date Wisebutton
-button id=tabBig class=tab-btn onclick=setExpenseTab('big')🚨 Big Expensebrsmall20000+ Tk - Only Checksmallbutton
-div
-div id=expenseTabInfo style=font-weight800;font-size13pxdiv
-!-- FILTERS - Only for All  Date Wise --
-div id=expenseFilters style=margin-top10px
-div class=filter-rowinput id=expFilterDate type=date onchange=render()select id=expFilterType onchange=render()option value=ALLAll TypeoptionoptionFixedAsset (Table, Chair, Carpet)optionoptionDaily (Vara, Light, Tea)optionoptionMonthly RentoptionoptionElectricity BilloptionoptionNet BilloptionoptionOthers Billoptionoption value=NO_TYPENo Type  Oldoptionselectdiv
-button class=btn-sm style=background#111 onclick=clearExpFilter()Clear Filterbutton
-div
-div id=coList style=margin-top10pxdiv
-div id=bigExpenseList style=margin-top10pxdiv
-div
-div
+<!-- EXPENSE TABS -->
+<div class="box box-col"><h3>🧾 Expense List</h3>
+<div style="display:flex;gap:8px;margin-bottom:10px">
+<button id="tabAll" class="tab-btn active" onclick="setExpenseTab('all')">📋 All Expense</button>
+<button id="tabDate" class="tab-btn" onclick="setExpenseTab('date')">📅 Date Wise</button>
+<button id="tabBig" class="tab-btn" onclick="setExpenseTab('big')">🚨 Big Expense<br><small>20000+ Tk - Only Check</small></button>
+</div>
+<div id="expenseTabInfo" style="font-weight:800;font-size:13px"></div>
+<!-- FILTERS - Only for All / Date Wise -->
+<div id="expenseFilters" style="margin-top:10px">
+<div class="filter-row"><input id="expFilterDate" type="date" onchange="render()"><select id="expFilterType" onchange="render()"><option value="ALL">All Type</option><option>FixedAsset (Table, Chair, Carpet)</option><option>Daily (Vara, Light, Tea)</option><option>Monthly Rent</option><option>Electricity Bill</option><option>Net Bill</option><option>Others Bill</option><option value="NO_TYPE">No Type / Old</option></select></div>
+<button class="btn-sm" style="background:#111" onclick="clearExpFilter()">Clear Filter</button>
+</div>
+<div id="coList" style="margin-top:10px"></div>
+<div id="bigExpenseList" style="margin-top:10px"></div>
+</div>
+</div>
 
-div id=p-sell class=pagebutton class=back onclick=goDash()← Backbuttonh2🛍️ Sell - Add New Sellh2
-div class=box box-colselect id=sellSelselectdiv id=sellInfo style=font-weight700div
-input id=sellQty type=number value=1 placeholder=Qtyinput id=sellPrice type=number placeholder=Real Sell Priceinput id=sellDate type=date
-button class=btn style=background#7C3AED onclick=addSell()✅ Add Sell - Real Sellbuttondivdiv id=sellHistdivdiv
+<div id="p-sell" class="page"><button class="back" onclick="goDash()">← Back</button><h2>🛍️ Sell - Add New Sell</h2>
+<div class="box box-col"><select id="sellSel"></select><div id="sellInfo" style="font-weight:700"></div>
+<input id="sellQty" type="number" value="1" placeholder="Qty"><input id="sellPrice" type="number" placeholder="Real Sell Price"><input id="sellDate" type="date">
+<button class="btn" style="background:#7C3AED" onclick="addSell()">✅ Add Sell - Real Sell</button></div><div id="sellHist"></div></div>
 
-div id=p-report class=pagebutton class=back onclick=goDash()← Backbuttonh2📉 Sell Report - Code Wiseh2
-div id=sellReportBox class=box box-coldiv
-tabletheadtrthCodeththTotal QtyththAsking TotalththReal Sell TotalththCosting TotalththProfitththExpected Loss  Profitthtrtheadtbody id=sellReportCodeWisetbodytablebr
-h3📝 Sob Sell er Details - Khata Motoh3
-tabletheadtrthCodeththAsking PriceththReal SellththCostingththProfitththExpected Loss  ProfitththDatethtrtheadtbody id=sellReportTabletbodytablediv
+<div id="p-report" class="page"><button class="back" onclick="goDash()">← Back</button><h2>📉 Sell Report - Code Wise</h2>
+<div id="sellReportBox" class="box box-col"></div>
+<table><thead><tr><th>Code</th><th>Total Qty</th><th>Asking Total</th><th>Real Sell Total</th><th>Costing Total</th><th>Profit</th><th>Expected Loss / Profit</th></tr></thead><tbody id="sellReportCodeWise"></tbody></table><br>
+<h3>📝 Sob Sell er Details - Khata Moto</h3>
+<table><thead><tr><th>Code</th><th>Asking Price</th><th>Real Sell</th><th>Costing</th><th>Profit</th><th>Expected Loss / Profit</th><th>Date</th></tr></thead><tbody id="sellReportTable"></tbody></table></div>
 
-div id=p-products class=pagebutton class=back onclick=goDash()← Backbuttonh2👔 Productsh2
-div class=box box-colh3➕ Add New Producth3input id=pCode placeholder=Code e.g A01input id=pName placeholder=Nameinput id=pPrice type=number placeholder=Asking Priceinput id=pCost type=number placeholder=Costinginput id=pStock type=number placeholder=Stockbutton class=btn style=background#EC4899 onclick=addProd()➕ Add Productbuttondivdiv id=prodListdivdiv
+<div id="p-products" class="page"><button class="back" onclick="goDash()">← Back</button><h2>👔 Products</h2>
+<div class="box box-col"><h3>➕ Add New Product</h3><input id="pCode" placeholder="Code e.g A01"><input id="pName" placeholder="Name"><input id="pPrice" type="number" placeholder="Asking Price"><input id="pCost" type="number" placeholder="Costing"><input id="pStock" type="number" placeholder="Stock"><button class="btn" style="background:#EC4899" onclick="addProd()">➕ Add Product</button></div><div id="prodList"></div></div>
 
-div id=p-stock class=pagebutton class=back onclick=goDash()← Backbuttonh2📦 Stockh2div id=stockListdivdiv
+<div id="p-stock" class="page"><button class="back" onclick="goDash()">← Back</button><h2>📦 Stock</h2><div id="stockList"></div></div>
 
-div id=p-settings class=pagebutton class=back onclick=goDash()← Backbuttonh2⚙️ Settings Fullh2
-div class=box box-colh3🔐 Admin Loginh3div id=adminStatusdivdiv id=adminInfodivbutton class=btn style=background#111 onclick=adminLogin()🔐 Admin Loginbuttonbutton class=btn style=background#666 onclick=logoutAdmin()🚪 Logoutbuttondiv
-div class=box box-colh3✏️ Edit Approvalh3
-div class=switchEnable Edit (Admin Only)div class=toggle id=editToggle onclick=toggleSet('allowEdit')div class=toggle-dotdivdivdiv
-div class=switchRequire Confirmdiv class=toggle id=editConfirmToggle onclick=toggleSet('confirmEdit')div class=toggle-dotdivdivdiv
-div class=switchAllow Edit Investordiv class=toggle id=editInvestToggle onclick=toggleSet('editInvest')div class=toggle-dotdivdivdiv
-div class=switchAllow Edit Productsdiv class=toggle id=editProdToggle onclick=toggleSet('editProduct')div class=toggle-dotdivdivdivdiv
-div class=box box-colh3🗑️ Delete Approvalh3
-div class=switchEnable Deletediv class=toggle id=delToggle onclick=toggleSet('allowDelete')div class=toggle-dotdivdivdiv
-div class=switchConfirm Popupdiv class=toggle id=delConfirmToggle onclick=toggleSet('confirmDelete')div class=toggle-dotdivdivdiv
-div class=switchType DELETEdiv class=toggle id=delTypeToggle onclick=toggleSet('typeDelete')div class=toggle-dotdivdivdivdiv
-div class=box box-colh3🔔 Notificationh3div class=switchEnable Alldiv class=toggle id=notifToggle onclick=toggleSet('notifications')div class=toggle-dotdivdivdivinput id=notifEmail placeholder=Save Emailbutton class=btn style=background#0D9488 onclick=saveNotifEmail()Save Emailbuttondiv id=notifLogdivdiv
-div class=box box-colh3💾 Data Managementh3button class=btn style=background#3B82F6 onclick=exportData()📤 Exportbuttonbutton class=btn style=background#10B981 onclick=importData()📥 Importbuttonbutton class=btn style=background#F59E0B onclick=editAllData()✏️ Edit Allbuttonbutton class=btn style=background#EF4444 onclick=deleteAllData()🗑️ Delete Allbuttontextarea id=dataEditortextareabutton id=saveDataBtn class=btn style=background#111;displaynone onclick=saveEditedData()Savebuttondiv
-div class=box box-colh3📧 Backup Dailyh3div class=switchEnable Daily Backupdiv class=toggle id=backupToggle onclick=toggleSet('dailyBackup')div class=toggle-dotdivdivdivinput id=backupEmail placeholder=Backup Emailselect id=backupTimeoption0900 AMoptionoption0200 PMoptionoption0600 PMoptionoption0900 PMoptionselectbutton class=btn style=background#7C3AED onclick=sendBackupNow()Send Nowbuttonbutton class=btn style=background#111 onclick=scheduleBackup()Schedule Dailybuttondiv id=backupLogdivdiv
-button class=btn style=background#111 onclick=saveAllSettings()💾 Save All Settingsbuttondiv
+<div id="p-settings" class="page"><button class="back" onclick="goDash()">← Back</button><h2>⚙️ Settings Full</h2>
+<div class="box box-col"><h3>🔐 Admin Login</h3><div id="adminStatus"></div><div id="adminInfo"></div><button class="btn" style="background:#111" onclick="adminLogin()">🔐 Admin Login</button><button class="btn" style="background:#666" onclick="logoutAdmin()">🚪 Logout</button></div>
+<div class="box box-col"><h3>✏️ Edit Approval</h3>
+<div class="switch">Enable Edit (Admin Only)<div class="toggle" id="editToggle" onclick="toggleSet('allowEdit')"><div class="toggle-dot"></div></div></div>
+<div class="switch">Require Confirm<div class="toggle" id="editConfirmToggle" onclick="toggleSet('confirmEdit')"><div class="toggle-dot"></div></div></div>
+<div class="switch">Allow Edit Investor<div class="toggle" id="editInvestToggle" onclick="toggleSet('editInvest')"><div class="toggle-dot"></div></div></div>
+<div class="switch">Allow Edit Products<div class="toggle" id="editProdToggle" onclick="toggleSet('editProduct')"><div class="toggle-dot"></div></div></div></div>
+<div class="box box-col"><h3>🗑️ Delete Approval</h3>
+<div class="switch">Enable Delete<div class="toggle" id="delToggle" onclick="toggleSet('allowDelete')"><div class="toggle-dot"></div></div></div>
+<div class="switch">Confirm Popup<div class="toggle" id="delConfirmToggle" onclick="toggleSet('confirmDelete')"><div class="toggle-dot"></div></div></div>
+<div class="switch">Type DELETE<div class="toggle" id="delTypeToggle" onclick="toggleSet('typeDelete')"><div class="toggle-dot"></div></div></div></div>
+<div class="box box-col"><h3>🔔 Notification</h3><div class="switch">Enable All<div class="toggle" id="notifToggle" onclick="toggleSet('notifications')"><div class="toggle-dot"></div></div></div><input id="notifEmail" placeholder="Save Email"><button class="btn" style="background:#0D9488" onclick="saveNotifEmail()">Save Email</button><div id="notifLog"></div></div>
+<div class="box box-col"><h3>💾 Data Management</h3><button class="btn" style="background:#3B82F6" onclick="exportData()">📤 Export</button><button class="btn" style="background:#10B981" onclick="importData()">📥 Import</button><button class="btn" style="background:#F59E0B" onclick="editAllData()">✏️ Edit All</button><button class="btn" style="background:#EF4444" onclick="deleteAllData()">🗑️ Delete All</button><textarea id="dataEditor"></textarea><button id="saveDataBtn" class="btn" style="background:#111;display:none" onclick="saveEditedData()">Save</button></div>
+<div class="box box-col"><h3>📧 Backup Daily</h3><div class="switch">Enable Daily Backup<div class="toggle" id="backupToggle" onclick="toggleSet('dailyBackup')"><div class="toggle-dot"></div></div></div><input id="backupEmail" placeholder="Backup Email"><select id="backupTime"><option>09:00 AM</option><option>02:00 PM</option><option>06:00 PM</option><option>09:00 PM</option></select><button class="btn" style="background:#7C3AED" onclick="sendBackupNow()">Send Now</button><button class="btn" style="background:#111" onclick="scheduleBackup()">Schedule Daily</button><div id="backupLog"></div></div>
+<button class="btn" style="background:#111" onclick="saveAllSettings()">💾 Save All Settings</button></div>
 
-script type=module
-import {initializeApp} from httpswww.gstatic.comfirebasejs10.12.0firebase-app.js;
-import {getFirestore,doc,getDoc,setDoc} from httpswww.gstatic.comfirebasejs10.12.0firebase-firestore.js;
-const firebaseConfig={apiKeyAIzaSyBhj6PUiJKSWITqlbEB_5WxD4H2u_dnnI8,authDomainmanor-e23d6.firebaseapp.com,projectIdmanor-e23d6,storageBucketmanor-e23d6.firebasestorage.app,messagingSenderId553501631423,appId1553501631423webb66c63651d8a42c756370a};
-const app=initializeApp(firebaseConfig);const db=getFirestore(app);const DOC_REF=doc(db,manor_data,main_rainbow_exact_screenshot);window.ADMIN_EMAIL=elmanor.house@gmail.com;
-const EMBEDDED_BACKUP={products[{id1794843308385,codeA02,nameBadhon Panjabi,price1500,stock50,cost900},{id1794835998526,codeA01,nameRaihan Panjabi,price1000,stock50,cost650},{id1794843308386,codeA03,nameMostofa Panjabi,price1200,stock30,cost800}],cashOut[{amt600,date2026-11-15,reasonলকার},{amt130,date2026-11-15,reasonভিমবার},{amt100,date2026-11-15,reasonহেলপার},{amt3370,date2026-11-17,reasonCarpet + vara},{amt30,date2026-11-18,reasonলাইট},{amt12000,date2026-11-19,reasonTable + 2 chair},{amt350,date2026-11-19,reasonVara+ Expense},{amt310,date2026-11-21,reasonVara},{amt100,date2026-11-15,reasonচা+ পানি},{amt60,date2026-11-21,reasonসাদা কস্টেপ},{amt46490,date2026-11-22,reasonFull Previous Expenses},{amt3000,date2026-11-30,reasonMostofa Additional}],sales[{nameBadhon Panjabi,codeA02,qty1,total1400,date2026-11-27,listPrice1500,sellPrice1400,cost900,realProfit500,expDiff-100}],owners[{nameMd.Mostofa Jamal,total35060,lastDate2026-11-30,color#EF4444},{nameMd.Raihan Mahmud,total25150,lastDate2026-11-29,color#0D9488},{nameMd.Riazul Hasan,total5050,lastDate2026-11-19,color#7C3AED}],
-investHistory[{idh1,nameMd.Mostofa Jamal,amt35060,date2026-11-30,typeadd,notePrevious Total},{idh2,nameMd.Raihan Mahmud,amt25150,date2026-11-29,typeadd,notePrevious Total},{idh3,nameMd.Riazul Hasan,amt5050,date2026-11-19,typeadd,notePrevious Total}]};
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import {getFirestore,doc,getDoc,setDoc} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+const firebaseConfig={apiKey:"AIzaSyBhj6PUiJKSWITqlbEB_5WxD4H2u_dnnI8",authDomain:"manor-e23d6.firebaseapp.com",projectId:"manor-e23d6",storageBucket:"manor-e23d6.firebasestorage.app",messagingSenderId:"553501631423",appId:"1:553501631423:web:b66c63651d8a42c756370a"};
+const app=initializeApp(firebaseConfig);const db=getFirestore(app);const DOC_REF=doc(db,"manor_data","main_rainbow_exact_screenshot");window.ADMIN_EMAIL="elmanor.house@gmail.com";
+const EMBEDDED_BACKUP={products:[{id:"1794843308385",code:"A02",name:"Badhon Panjabi",price:1500,stock:50,cost:900},{id:"1794835998526",code:"A01",name:"Raihan Panjabi",price:1000,stock:50,cost:650},{id:"1794843308386",code:"A03",name:"Mostofa Panjabi",price:1200,stock:30,cost:800}],cashOut:[{amt:600,date:"2026-11-15",reason:"লকার"},{amt:130,date:"2026-11-15",reason:"ভিমবার"},{amt:100,date:"2026-11-15",reason:"হেলপার"},{amt:3370,date:"2026-11-17",reason:"Carpet + vara"},{amt:30,date:"2026-11-18",reason:"লাইট"},{amt:12000,date:"2026-11-19",reason:"Table + 2 chair"},{amt:350,date:"2026-11-19",reason:"Vara+ Expense"},{amt:310,date:"2026-11-21",reason:"Vara"},{amt:100,date:"2026-11-15",reason:"চা+ পানি"},{amt:60,date:"2026-11-21",reason:"সাদা কস্টেপ"},{amt:46490,date:"2026-11-22",reason:"Full Previous Expenses"},{amt:3000,date:"2026-11-30",reason:"Mostofa Additional"}],sales:[{name:"Badhon Panjabi",code:"A02",qty:1,total:1400,date:"2026-11-27",listPrice:1500,sellPrice:1400,cost:900,realProfit:500,expDiff:-100}],owners:[{name:"Md.Mostofa Jamal",total:35060,lastDate:"2026-11-30",color:"#EF4444"},{name:"Md.Raihan Mahmud",total:25150,lastDate:"2026-11-29",color:"#0D9488"},{name:"Md.Riazul Hasan",total:5050,lastDate:"2026-11-19",color:"#7C3AED"}],
+investHistory:[{id:"h1",name:"Md.Mostofa Jamal",amt:35060,date:"2026-11-30",type:"add",note:"Previous Total"},{id:"h2",name:"Md.Raihan Mahmud",amt:25150,date:"2026-11-29",type:"add",note:"Previous Total"},{id:"h3",name:"Md.Riazul Hasan",amt:5050,date:"2026-11-19",type:"add",note:"Previous Total"}]};
 window.prods=EMBEDDED_BACKUP.products;window.cOut=EMBEDDED_BACKUP.cashOut;window.sales=EMBEDDED_BACKUP.sales;window.owners=EMBEDDED_BACKUP.owners;window.investHistory=EMBEDDED_BACKUP.investHistory;
 window.isAdmin=localStorage.getItem('isAdmin')==='1';
 window.expenseTab='all'; window.BIG_LIMIT=20000;
-window.settings=JSON.parse(localStorage.getItem('manor_settings_exact')'{allowEdittrue,confirmEdittrue,editInvesttrue,editProducttrue,allowDeletetrue,confirmDeletetrue,typeDeletetrue,deleteInvesttrue,deleteExpensetrue,notificationstrue,notifInvesttrue,notifExpensetrue,notifSelltrue,notifStocktrue,notifBackuptrue,dailyBackuptrue}');
-window.getTotals=()={let totInvest=owners.reduce((s,o)=s+(o.total0),0);let totExp=cOut.reduce((s,x)=s+(x.amt0),0);let totSell=sales.reduce((s,x)=s+(x.total0),0);let rem=(totInvest+totSell)-totExp;return{totInvest,totExp,totSell,rem};};
-window.getCodeWiseReport=()={let map={};sales.forEach(s={if(!map[s.code]) map[s.code]={codes.code,names.name,qty0,askingTotal0,realTotal0,costTotal0,profitTotal0,expTotal0};map[s.code].qty+=s.qty;map[s.code].askingTotal+=s.listPrices.qty;map[s.code].realTotal+=s.sellPrices.qty;map[s.code].costTotal+=s.costs.qty;map[s.code].profitTotal+=s.realProfit0;map[s.code].expTotal+=s.expDiff0;});return Object.values(map);};
-window.goDash=()={document.getElementById('splash').style.display='none';document.querySelectorAll('.page').forEach(p=p.style.display='none');document.getElementById('dash').style.display='block';render();};
-window.openPage=(id)={document.getElementById('dash').style.display='none';document.getElementById('splash').style.display='none';document.querySelectorAll('.page').forEach(p=p.style.display='none');document.getElementById('p-'+id).style.display='block';render();};
-window.renderHisab=()={let t=getTotals();document.getElementById('hisabBox').innerHTML=`div class=hisab-card style=background#EF4444b💰 Remaining Balancebh2 style=font-size32px;font-weight900${t.rem} Tkh2divdiv style=displaygrid;grid-template-columns1fr 1fr;gap12pxdiv class=hisab-card style=background#F59E0B;color#000bTotal Investbh3 style=font-weight900${t.totInvest} Tkh3divdiv class=hisab-card style=background#0D9488bTotal Expensebh3 style=font-weight900${t.totExp} Tkh3divdiv class=hisab-card style=background#7C3AEDbSellbh3 style=font-weight900${t.totSell} Tkh3divdiv class=hisab-card style=background#10B981bInvest+Sellbh3 style=font-weight900${t.totInvest+t.totSell} Tkh3divdivdiv class=hisab-card cash-main style=margin-top12pxb💰 Cash In Hand + Petty Cashbh2 style=font-size36px;font-weight900;margin-top6px${t.rem} Tkh2div`;let hd=document.getElementById('hisabDetailBox');if(hd)hd.innerHTML=document.getElementById('hisabBox').innerHTML;let dit=document.getElementById('dashInvestTotal');if(dit) dit.innerText=t.totInvest+' Tk';let did=document.getElementById('dashInvestDetail');if(did) did.innerText=owners.map(o=o.name+' '+o.total+' Tk').join('  ');let dr=document.getElementById('dashRemaining');if(dr) dr.innerText=t.rem+' Tk';
-let big=cOut.filter(c=c.amt=BIG_LIMIT); let bigTot=big.reduce((s,x)=s+x.amt,0); let db=document.getElementById('dashBigExpense'); if(db) db.innerText= big.length===0 'No Big Expense ✅'  `${big.length} ta Big Expense  Total ${bigTot} Tk  Sobcheye boro ${Math.max(...big.map(x=x.amt))} Tk`;
+window.settings=JSON.parse(localStorage.getItem('manor_settings_exact')||'{"allowEdit":true,"confirmEdit":true,"editInvest":true,"editProduct":true,"allowDelete":true,"confirmDelete":true,"typeDelete":true,"deleteInvest":true,"deleteExpense":true,"notifications":true,"notifInvest":true,"notifExpense":true,"notifSell":true,"notifStock":true,"notifBackup":true,"dailyBackup":true}');
+window.getTotals=()=>{let totInvest=owners.reduce((s,o)=>s+(o.total||0),0);let totExp=cOut.reduce((s,x)=>s+(x.amt||0),0);let totSell=sales.reduce((s,x)=>s+(x.total||0),0);let rem=(totInvest+totSell)-totExp;return{totInvest,totExp,totSell,rem};};
+window.getCodeWiseReport=()=>{let map={};sales.forEach(s=>{if(!map[s.code]) map[s.code]={code:s.code,name:s.name,qty:0,askingTotal:0,realTotal:0,costTotal:0,profitTotal:0,expTotal:0};map[s.code].qty+=s.qty;map[s.code].askingTotal+=s.listPrice*s.qty;map[s.code].realTotal+=s.sellPrice*s.qty;map[s.code].costTotal+=s.cost*s.qty;map[s.code].profitTotal+=s.realProfit||0;map[s.code].expTotal+=s.expDiff||0;});return Object.values(map);};
+window.goDash=()=>{document.getElementById('splash').style.display='none';document.querySelectorAll('.page').forEach(p=>p.style.display='none');document.getElementById('dash').style.display='block';render();};
+window.openPage=(id)=>{document.getElementById('dash').style.display='none';document.getElementById('splash').style.display='none';document.querySelectorAll('.page').forEach(p=>p.style.display='none');document.getElementById('p-'+id).style.display='block';render();};
+window.renderHisab=()=>{let t=getTotals();document.getElementById('hisabBox').innerHTML=`<div class="hisab-card" style="background:#EF4444"><b>💰 Remaining Balance</b><h2 style="font-size:32px;font-weight:900">${t.rem} Tk</h2></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div class="hisab-card" style="background:#F59E0B;color:#000"><b>Total Invest</b><h3 style="font-weight:900">${t.totInvest} Tk</h3></div><div class="hisab-card" style="background:#0D9488"><b>Total Expense</b><h3 style="font-weight:900">${t.totExp} Tk</h3></div><div class="hisab-card" style="background:#7C3AED"><b>Sell</b><h3 style="font-weight:900">${t.totSell} Tk</h3></div><div class="hisab-card" style="background:#10B981"><b>Invest+Sell</b><h3 style="font-weight:900">${t.totInvest+t.totSell} Tk</h3></div></div><div class="hisab-card cash-main" style="margin-top:12px"><b>💰 Cash In Hand + Petty Cash</b><h2 style="font-size:36px;font-weight:900;margin-top:6px">${t.rem} Tk</h2></div>`;let hd=document.getElementById('hisabDetailBox');if(hd)hd.innerHTML=document.getElementById('hisabBox').innerHTML;let dit=document.getElementById('dashInvestTotal');if(dit) dit.innerText=t.totInvest+' Tk';let did=document.getElementById('dashInvestDetail');if(did) did.innerText=owners.map(o=>o.name+': '+o.total+' Tk').join(' | ');let dr=document.getElementById('dashRemaining');if(dr) dr.innerText=t.rem+' Tk';
+let big=cOut.filter(c=>c.amt>=BIG_LIMIT); let bigTot=big.reduce((s,x)=>s+x.amt,0); let db=document.getElementById('dashBigExpense'); if(db) db.innerText= big.length===0? 'No Big Expense ✅' : `${big.length} ta Big Expense | Total: ${bigTot} Tk | Sobcheye boro: ${Math.max(...big.map(x=>x.amt))} Tk`;
 };
-window.fillSellPrice=()={let id=document.getElementById('sellSel').value;let p=prods.find(x=x.id==id);if(!p) return;let sp=document.getElementById('sellPrice');if(sp) sp.value=p.price;let si=document.getElementById('sellInfo');if(si) si.innerText=`Code ${p.code}  Asking ${p.price} Tk  Costing ${p.cost0} Tk  Expected Profit ${p.price-(p.cost0)} Tk`;};
-window.renderInvestHistory=()={
+window.fillSellPrice=()=>{let id=document.getElementById('sellSel')?.value;let p=prods.find(x=>x.id==id);if(!p) return;let sp=document.getElementById('sellPrice');if(sp) sp.value=p.price;let si=document.getElementById('sellInfo');if(si) si.innerText=`Code: ${p.code} | Asking: ${p.price} Tk | Costing: ${p.cost||0} Tk | Expected Profit: ${p.price-(p.cost||0)} Tk`;};
+window.renderInvestHistory=()=>{
   let listEl=document.getElementById('investHistList'); if(!listEl) return;
-  let fName=document.getElementById('histFilterName').value'ALL'; let fDate=document.getElementById('histFilterDate').value'';
-  let filtered=[...investHistory].sort((a,b)= new Date(b.date)-new Date(a.date));
-  if(fName!=='ALL') filtered=filtered.filter(x=x.name===fName); if(fDate) filtered=filtered.filter(x=x.date===fDate);
-  let totAdd=filtered.filter(x=x.type==='add').reduce((s,x)=s+x.amt,0); let totDeduct=filtered.filter(x=x.type==='deduct').reduce((s,x)=s+x.amt,0);
-  let sumEl=document.getElementById('histSummary'); if(sumEl) sumEl.innerHTML=`Showing ${filtered.length} entries  Add ${totAdd} Tk  Deduct ${totDeduct} Tk  Net ${totAdd-totDeduct} Tk`;
-  if(filtered.length===0){listEl.innerHTML='div style=padding12px;font-weight700Kono Invest History naidiv'; return;}
-  let byDate={}; filtered.forEach(h={ if(!byDate[h.date]) byDate[h.date]=[]; byDate[h.date].push(h); }); let html='';
-  Object.keys(byDate).sort((a,b)= new Date(b)-new Date(a)).forEach(date={ let dayTotal=byDate[date].reduce((s,x)= s + (x.type==='add'x.amt-x.amt),0); html+=`div style=font-weight900;background#111;color#fff;padding8px 12px;border-radius10px;margin12px 0 6px📅 ${date} — Day Net ${dayTotal} Tkdiv`; byDate[date].forEach(h={ let isAdd=h.type==='add'; let col=isAdd'#10B981''#EF4444'; let sign=isAdd'+''-'; html+=`div class=box style=border-left6px solid ${col}div class=box-infob style=font-weight900${h.name}bbrsmall style=font-weight700${h.date}  ${h.note''}smalldivdiv style=text-alignrightb style=color${col};font-weight900${sign}${h.amt} Tkbbrbutton class=btn-sm style=background#111;margin-top4px onclick=editInvestEntry('${h.id}')✏️ Editbuttonbutton class=btn-sm style=background#EF4444 onclick=deductInvestEntry('${h.id}')➖ Deduct  Deletebuttondivdiv`; }); });
+  let fName=document.getElementById('histFilterName')?.value||'ALL'; let fDate=document.getElementById('histFilterDate')?.value||'';
+  let filtered=[...investHistory].sort((a,b)=> new Date(b.date)-new Date(a.date));
+  if(fName!=='ALL') filtered=filtered.filter(x=>x.name===fName); if(fDate) filtered=filtered.filter(x=>x.date===fDate);
+  let totAdd=filtered.filter(x=>x.type==='add').reduce((s,x)=>s+x.amt,0); let totDeduct=filtered.filter(x=>x.type==='deduct').reduce((s,x)=>s+x.amt,0);
+  let sumEl=document.getElementById('histSummary'); if(sumEl) sumEl.innerHTML=`Showing: ${filtered.length} entries | Add: ${totAdd} Tk | Deduct: ${totDeduct} Tk | Net: ${totAdd-totDeduct} Tk`;
+  if(filtered.length===0){listEl.innerHTML='<div style="padding:12px;font-weight:700">Kono Invest History nai</div>'; return;}
+  let byDate={}; filtered.forEach(h=>{ if(!byDate[h.date]) byDate[h.date]=[]; byDate[h.date].push(h); }); let html='';
+  Object.keys(byDate).sort((a,b)=> new Date(b)-new Date(a)).forEach(date=>{ let dayTotal=byDate[date].reduce((s,x)=> s + (x.type==='add'?x.amt:-x.amt),0); html+=`<div style="font-weight:900;background:#111;color:#fff;padding:8px 12px;border-radius:10px;margin:12px 0 6px">📅 ${date} — Day Net: ${dayTotal} Tk</div>`; byDate[date].forEach(h=>{ let isAdd=h.type==='add'; let col=isAdd?'#10B981':'#EF4444'; let sign=isAdd?'+':'-'; html+=`<div class="box" style="border-left:6px solid ${col}"><div class="box-info"><b style="font-weight:900">${h.name}</b><br><small style="font-weight:700">${h.date} | ${h.note||''}</small></div><div style="text-align:right"><b style="color:${col};font-weight:900">${sign}${h.amt} Tk</b><br><button class="btn-sm" style="background:#111;margin-top:4px" onclick="editInvestEntry('${h.id}')">✏️ Edit</button><button class="btn-sm" style="background:#EF4444" onclick="deductInvestEntry('${h.id}')">➖ Deduct / Delete</button></div></div>`; }); });
   listEl.innerHTML=html;
 };
-window.clearHistFilter=()={document.getElementById('histFilterName').value='ALL';document.getElementById('histFilterDate').value='';render();};
+window.clearHistFilter=()=>{document.getElementById('histFilterName').value='ALL';document.getElementById('histFilterDate').value='';render();};
 
- ===== EXPENSE TABS LOGIC =====
-window.setExpenseTab=(tab)={ expenseTab=tab; render(); };
-window.clearExpFilter=()={ let d=document.getElementById('expFilterDate'); if(d) d.value=''; let t=document.getElementById('expFilterType'); if(t) t.value='ALL'; render(); };
-window.renderExpenseList=()={
+// ===== EXPENSE TABS LOGIC =====
+window.setExpenseTab=(tab)=>{ expenseTab=tab; render(); };
+window.clearExpFilter=()=>{ let d=document.getElementById('expFilterDate'); if(d) d.value=''; let t=document.getElementById('expFilterType'); if(t) t.value='ALL'; render(); };
+window.renderExpenseList=()=>{
   let coL=document.getElementById('coList'); let bigEl=document.getElementById('bigExpenseList'); let infoEl=document.getElementById('expenseTabInfo'); let filtEl=document.getElementById('expenseFilters');
   if(!coL) return;
-   Tab button active
-  ['tabAll','tabDate','tabBig'].forEach(id={let el=document.getElementById(id); if(el) el.classList.remove('active','big-active');});
-  if(expenseTab==='all') document.getElementById('tabAll').classList.add('active');
-  if(expenseTab==='date') document.getElementById('tabDate').classList.add('active');
-  if(expenseTab==='big') document.getElementById('tabBig').classList.add('big-active');
-  if(filtEl) filtEl.style.display = (expenseTab==='big')  'none'  'block';
+  // Tab button active
+  ['tabAll','tabDate','tabBig'].forEach(id=>{let el=document.getElementById(id); if(el) el.classList.remove('active','big-active');});
+  if(expenseTab==='all') document.getElementById('tabAll')?.classList.add('active');
+  if(expenseTab==='date') document.getElementById('tabDate')?.classList.add('active');
+  if(expenseTab==='big') document.getElementById('tabBig')?.classList.add('big-active');
+  if(filtEl) filtEl.style.display = (expenseTab==='big') ? 'none' : 'block';
   if(bigEl) bigEl.innerHTML=''; coL.innerHTML='';
 
-   BIG EXPENSE TAB - ONLY CHECK, NO EDITDELETE
+  // BIG EXPENSE TAB - ONLY CHECK, NO EDIT/DELETE
   if(expenseTab==='big'){
-    let big=[...cOut].map((c,i)=({...c,origIdxi})).filter(c=c.amt=BIG_LIMIT).sort((a,b)= new Date(b.date)-new Date(a.date));
-    let tot=big.reduce((s,x)=s+x.amt,0);
-    if(infoEl) infoEl.innerHTML=`🚨 Big Expense (20000+ Tk per issue) - ONLY FOR CHECK  Total ${big.length} ta  Amount ${tot} Tk  Ekhane EditDelete hobe na, vul hole All Expense tab theke edit koro`;
-    if(big.length===0){ bigEl.innerHTML='div style=padding14px;font-weight800;text-aligncenter✅ Kono Big Expense nai - 20000+ Tk er kono ekok khoroch hoy naidiv'; return; }
-     Group by date also
-    let byDate={}; big.forEach(c={ if(!byDate[c.date]) byDate[c.date]=[]; byDate[c.date].push(c); });
+    let big=[...cOut].map((c,i)=>({...c,origIdx:i})).filter(c=>c.amt>=BIG_LIMIT).sort((a,b)=> new Date(b.date)-new Date(a.date));
+    let tot=big.reduce((s,x)=>s+x.amt,0);
+    if(infoEl) infoEl.innerHTML=`🚨 Big Expense (20000+ Tk per issue) - ONLY FOR CHECK | Total: ${big.length} ta | Amount: ${tot} Tk | Ekhane Edit/Delete hobe na, vul hole All Expense tab theke edit koro`;
+    if(big.length===0){ bigEl.innerHTML='<div style="padding:14px;font-weight:800;text-align:center">✅ Kono Big Expense nai - 20000+ Tk er kono ekok khoroch hoy nai</div>'; return; }
+    // Group by date also
+    let byDate={}; big.forEach(c=>{ if(!byDate[c.date]) byDate[c.date]=[]; byDate[c.date].push(c); });
     let html='';
-    Object.keys(byDate).sort((a,b)= new Date(b)-new Date(a)).forEach(date={
-      let dayTot=byDate[date].reduce((s,x)=s+x.amt,0);
-      html+=`div style=font-weight900;background#EF4444;color#fff;padding8px 12px;border-radius10px;margin12px 0 6px📅 ${date} — Big Total ${dayTot} Tk (${byDate[date].length} ta)div`;
-      byDate[date].forEach(c={
-        html+=`div class=box big-carddiv class=box-infob style=font-weight900🚨 ${c.reason}bbrsmall style=font-weight700${c.date}  ${c.expType'No Type'}  Per Issue ${c.amt} Tksmallbrspan style=background#EF4444;color#fff;padding3px 8px;border-radius8px;font-size11px;font-weight900BIG EXPENSE - CHECK ONLYspandivdiv style=text-alignrightb style=color#EF4444;font-weight900;font-size18px${c.amt} TkbbrsmallOriginal Index #${c.origIdx+1}smalldivdiv`;
+    Object.keys(byDate).sort((a,b)=> new Date(b)-new Date(a)).forEach(date=>{
+      let dayTot=byDate[date].reduce((s,x)=>s+x.amt,0);
+      html+=`<div style="font-weight:900;background:#EF4444;color:#fff;padding:8px 12px;border-radius:10px;margin:12px 0 6px">📅 ${date} — Big Total: ${dayTot} Tk (${byDate[date].length} ta)</div>`;
+      byDate[date].forEach(c=>{
+        html+=`<div class="box big-card"><div class="box-info"><b style="font-weight:900">🚨 ${c.reason}</b><br><small style="font-weight:700">${c.date} | ${c.expType||'No Type'} | Per Issue: ${c.amt} Tk</small><br><span style="background:#EF4444;color:#fff;padding:3px 8px;border-radius:8px;font-size:11px;font-weight:900">BIG EXPENSE - CHECK ONLY</span></div><div style="text-align:right"><b style="color:#EF4444;font-weight:900;font-size:18px">${c.amt} Tk</b><br><small>Original Index: #${c.origIdx+1}</small></div></div>`;
       });
     });
     bigEl.innerHTML=html; return;
   }
 
-   ALL  DATE WISE
-  let fDate=document.getElementById('expFilterDate').value''; let fType=document.getElementById('expFilterType').value'ALL';
-  let filtered=cOut.map((c,i)=({...c,origIdxi})).sort((a,b)= new Date(b.date)-new Date(a.date));
-  if(fDate) filtered=filtered.filter(c=c.date===fDate);
-  if(fType!=='ALL'){ if(fType==='NO_TYPE') filtered=filtered.filter(c=!c.expType); else filtered=filtered.filter(c=c.expType===fType); }
-  let totFiltered=filtered.reduce((s,x)=s+x.amt,0);
-  if(infoEl) infoEl.innerHTML = expenseTab==='date'  `📅 Date Wise - Showing ${filtered.length} entries  Total ${totFiltered} Tk`  `📋 All Expense - Showing ${filtered.length} entries  Total ${totFiltered} Tk`;
-  if(filtered.length===0){ coL.innerHTML='div style=padding12px;font-weight700Kono Expense naidiv'; return; }
+  // ALL / DATE WISE
+  let fDate=document.getElementById('expFilterDate')?.value||''; let fType=document.getElementById('expFilterType')?.value||'ALL';
+  let filtered=cOut.map((c,i)=>({...c,origIdx:i})).sort((a,b)=> new Date(b.date)-new Date(a.date));
+  if(fDate) filtered=filtered.filter(c=>c.date===fDate);
+  if(fType!=='ALL'){ if(fType==='NO_TYPE') filtered=filtered.filter(c=>!c.expType); else filtered=filtered.filter(c=>c.expType===fType); }
+  let totFiltered=filtered.reduce((s,x)=>s+x.amt,0);
+  if(infoEl) infoEl.innerHTML = expenseTab==='date' ? `📅 Date Wise - Showing: ${filtered.length} entries | Total: ${totFiltered} Tk` : `📋 All Expense - Showing: ${filtered.length} entries | Total: ${totFiltered} Tk`;
+  if(filtered.length===0){ coL.innerHTML='<div style="padding:12px;font-weight:700">Kono Expense nai</div>'; return; }
 
   if(expenseTab==='date'){
-    let byDate={}; filtered.forEach(c={ if(!byDate[c.date]) byDate[c.date]=[]; byDate[c.date].push(c); });
+    let byDate={}; filtered.forEach(c=>{ if(!byDate[c.date]) byDate[c.date]=[]; byDate[c.date].push(c); });
     let html='';
-    Object.keys(byDate).sort((a,b)= new Date(b)-new Date(a)).forEach(date={
-      let dayTot=byDate[date].reduce((s,x)=s+x.amt,0);
-      let isBigDay=byDate[date].some(x=x.amt=BIG_LIMIT);
-      html+=`div style=font-weight900;background${isBigDay'#EF4444''#111'};color#fff;padding8px 12px;border-radius10px;margin12px 0 6px📅 ${date} — Day Total ${dayTot} Tk (${byDate[date].length} ta) ${isBigDay'🚨 Big Expense Ache'''}div`;
-      byDate[date].forEach(c={
-        let cols=[#EF4444,#F59E0B,#0D9488,#7C3AED,#EC4899,#10B981,#3B82F6,#F97316]; let col=cols[c.origIdx%cols.length];
-        let bigBadge=c.amt=BIG_LIMIT`span style=background#EF4444;color#fff;padding2px 6px;border-radius6px;font-size11px🚨 BIG 20000+span```;
-        html+=`div class=box style=border-left6px solid ${col}div class=box-infob style=font-weight900${c.reason} ${bigBadge}bbrsmall style=font-weight700${c.date}  ${c.expType''}smalldivdivb style=color${col};font-weight900${c.amt} Tkbbrbutton class=btn-sm style=background#111;margin-top4px onclick=editExpense(${c.origIdx})✏️ Editbuttonbutton class=btn-sm style=background#EF4444 onclick=deleteExpense(${c.origIdx})🗑️buttondivdiv`;
+    Object.keys(byDate).sort((a,b)=> new Date(b)-new Date(a)).forEach(date=>{
+      let dayTot=byDate[date].reduce((s,x)=>s+x.amt,0);
+      let isBigDay=byDate[date].some(x=>x.amt>=BIG_LIMIT);
+      html+=`<div style="font-weight:900;background:${isBigDay?'#EF4444':'#111'};color:#fff;padding:8px 12px;border-radius:10px;margin:12px 0 6px">📅 ${date} — Day Total: ${dayTot} Tk (${byDate[date].length} ta) ${isBigDay?'🚨 Big Expense Ache':''}</div>`;
+      byDate[date].forEach(c=>{
+        let cols=["#EF4444","#F59E0B","#0D9488","#7C3AED","#EC4899","#10B981","#3B82F6","#F97316"]; let col=cols[c.origIdx%cols.length];
+        let bigBadge=c.amt>=BIG_LIMIT?`<span style="background:#EF4444;color:#fff;padding:2px 6px;border-radius:6px;font-size:11px">🚨 BIG 20000+</span>`:``;
+        html+=`<div class="box" style="border-left:6px solid ${col}"><div class="box-info"><b style="font-weight:900">${c.reason} ${bigBadge}</b><br><small style="font-weight:700">${c.date} | ${c.expType||''}</small></div><div><b style="color:${col};font-weight:900">${c.amt} Tk</b><br><button class="btn-sm" style="background:#111;margin-top:4px" onclick="editExpense(${c.origIdx})">✏️ Edit</button><button class="btn-sm" style="background:#EF4444" onclick="deleteExpense(${c.origIdx})">🗑️</button></div></div>`;
       });
     });
     coL.innerHTML=html; return;
   }
 
-   ALL - normal list
-  let cols=[#EF4444,#F59E0B,#0D9488,#7C3AED,#EC4899,#10B981,#3B82F6,#F97316];
-  filtered.forEach(c={ let col=cols[c.origIdx%cols.length]; let bigBadge=c.amt=BIG_LIMIT`span style=background#EF4444;color#fff;padding2px 6px;border-radius6px;font-size11px🚨 BIGspan```; coL.innerHTML+=`div class=box style=border-left6px solid ${col}div class=box-infob style=font-weight900${c.reason} ${bigBadge}bbrsmall style=font-weight700${c.date}  ${c.expType''}smalldivdivb style=color${col};font-weight900${c.amt} Tkbbrbutton class=btn-sm style=background#111;margin-top4px onclick=editExpense(${c.origIdx})✏️ Editbuttonbutton class=btn-sm style=background#EF4444 onclick=deleteExpense(${c.origIdx})🗑️buttondivdiv`; });
+  // ALL - normal list
+  let cols=["#EF4444","#F59E0B","#0D9488","#7C3AED","#EC4899","#10B981","#3B82F6","#F97316"];
+  filtered.forEach(c=>{ let col=cols[c.origIdx%cols.length]; let bigBadge=c.amt>=BIG_LIMIT?`<span style="background:#EF4444;color:#fff;padding:2px 6px;border-radius:6px;font-size:11px">🚨 BIG</span>`:``; coL.innerHTML+=`<div class="box" style="border-left:6px solid ${col}"><div class="box-info"><b style="font-weight:900">${c.reason} ${bigBadge}</b><br><small style="font-weight:700">${c.date} | ${c.expType||''}</small></div><div><b style="color:${col};font-weight:900">${c.amt} Tk</b><br><button class="btn-sm" style="background:#111;margin-top:4px" onclick="editExpense(${c.origIdx})">✏️ Edit</button><button class="btn-sm" style="background:#EF4444" onclick="deleteExpense(${c.origIdx})">🗑️</button></div></div>`; });
 };
 
-window.render=()={
+window.render=()=>{
 renderHisab();
-let totInvest=owners.reduce((s,o)=s+(o.total0),0);
-let oL=document.getElementById('ownerList');if(oL){oL.innerHTML='';owners.forEach((o)={let pct=totInvest0((o.totaltotInvest)100).toFixed(2)0;oL.innerHTML+=`div class=owner-card style=border-left-color${o.color}div style=displayflex;justify-contentspace-between;align-itemscenterdivb style=font-weight900;cursorpointer;color${o.color};text-decorationunderline onclick=addMoreTo('${o.name}')${o.name} 👈 Click to Add Morebbrsmall style=font-weight700${o.total} Tk  ${pct}% Share  Last ${o.lastDate}smalldiv class=pct-bardiv class=pct-fill style=width${pct}%;background${o.color}divdivdivdiv style=text-alignrightb style=color${o.color};font-size22px;font-weight900${pct}%bbrbutton class=btn-sm style=background${o.color};margin-top6px onclick=addMoreTo('${o.name}')+ Add Morebuttonbrbutton class=btn-sm style=background#111;margin-top6px onclick=deductFromOwner('${o.name}')➖ Deductbuttondivdivdiv`;});}
+let totInvest=owners.reduce((s,o)=>s+(o.total||0),0);
+let oL=document.getElementById('ownerList');if(oL){oL.innerHTML='';owners.forEach((o)=>{let pct=totInvest>0?((o.total/totInvest)*100).toFixed(2):0;oL.innerHTML+=`<div class="owner-card" style="border-left-color:${o.color}"><div style="display:flex;justify-content:space-between;align-items:center"><div><b style="font-weight:900;cursor:pointer;color:${o.color};text-decoration:underline" onclick="addMoreTo('${o.name}')">${o.name} 👈 Click to Add More</b><br><small style="font-weight:700">${o.total} Tk | ${pct}% Share | Last: ${o.lastDate}</small><div class="pct-bar"><div class="pct-fill" style="width:${pct}%;background:${o.color}"></div></div></div><div style="text-align:right"><b style="color:${o.color};font-size:22px;font-weight:900">${pct}%</b><br><button class="btn-sm" style="background:${o.color};margin-top:6px" onclick="addMoreTo('${o.name}')">+ Add More</button><br><button class="btn-sm" style="background:#111;margin-top:6px" onclick="deductFromOwner('${o.name}')">➖ Deduct</button></div></div></div>`;});}
 renderInvestHistory();
 renderExpenseList();
-let es=document.getElementById('expenseSummary');if(es){let t=getTotals();es.innerHTML=`Total ${t.totExp} Tk  ${cOut.length} entries  Remaining ${t.rem} Tk  Cash In Hand + Petty Cash ${t.rem} Tk`;}
-let sh=document.getElementById('sellHist');if(sh){sh.innerHTML='';sales.forEach((s,i)={sh.innerHTML+=`div class=box style=border-left6px solid #7C3AEDdiv class=box-infob style=font-weight900${s.code} - ${s.name}bbrsmall style=font-weight700Qty ${s.qty} = ${s.total} Tk  ${s.date}  Asking ${s.listPrice}  Real ${s.sellPrice}  Cost ${s.cost}  Profit ${s.realProfit}  Exp ${s.expDiff}smalldivdivb style=color#7C3AED;font-weight900${s.total} Tkbbrbutton class=btn-sm style=background#EF4444 onclick=deleteSell(${i})🗑️buttondivdiv`;});}
-let pl=document.getElementById('prodList');let sel=document.getElementById('sellSel');if(sel)sel.innerHTML='';if(pl){pl.innerHTML='';let cols=[#EF4444,#F59E0B,#0D9488,#7C3AED,#EC4899,#10B981];prods.forEach((p,i)={let col=cols[i%cols.length];pl.innerHTML+=`div class=box style=border-left6px solid ${col}div class=box-infob style=font-weight900${p.code} - ${p.name}bbrsmall style=font-weight700Asking ${p.price} Tk  Costing ${p.cost0} Tk  Profit ${p.price-(p.cost0)} Tk  Stock ${p.stock}smalldivdivbutton class=btn-sm style=background#111 onclick=editProduct(${i})✏️ Editbuttonbutton class=btn-sm style=background${col} onclick=addStock(${i})+ Stockbuttondivdiv`;if(sel)sel.innerHTML+=`option value=${p.id}${p.code} - ${p.name} - ${p.price} Tk - Stock ${p.stock}option`;});}
+let es=document.getElementById('expenseSummary');if(es){let t=getTotals();es.innerHTML=`Total: ${t.totExp} Tk | ${cOut.length} entries | Remaining: ${t.rem} Tk | Cash In Hand + Petty Cash ${t.rem} Tk`;}
+let sh=document.getElementById('sellHist');if(sh){sh.innerHTML='';sales.forEach((s,i)=>{sh.innerHTML+=`<div class="box" style="border-left:6px solid #7C3AED"><div class="box-info"><b style="font-weight:900">${s.code} - ${s.name}</b><br><small style="font-weight:700">Qty ${s.qty} = ${s.total} Tk | ${s.date} | Asking ${s.listPrice} | Real ${s.sellPrice} | Cost ${s.cost} | Profit ${s.realProfit} | Exp ${s.expDiff}</small></div><div><b style="color:#7C3AED;font-weight:900">${s.total} Tk</b><br><button class="btn-sm" style="background:#EF4444" onclick="deleteSell(${i})">🗑️</button></div></div>`;});}
+let pl=document.getElementById('prodList');let sel=document.getElementById('sellSel');if(sel)sel.innerHTML='';if(pl){pl.innerHTML='';let cols=["#EF4444","#F59E0B","#0D9488","#7C3AED","#EC4899","#10B981"];prods.forEach((p,i)=>{let col=cols[i%cols.length];pl.innerHTML+=`<div class="box" style="border-left:6px solid ${col}"><div class="box-info"><b style="font-weight:900">${p.code} - ${p.name}</b><br><small style="font-weight:700">Asking ${p.price} Tk | Costing ${p.cost||0} Tk | Profit ${p.price-(p.cost||0)} Tk | Stock ${p.stock}</small></div><div><button class="btn-sm" style="background:#111" onclick="editProduct(${i})">✏️ Edit</button><button class="btn-sm" style="background:${col}" onclick="addStock(${i})">+ Stock</button></div></div>`;if(sel)sel.innerHTML+=`<option value="${p.id}">${p.code} - ${p.name} - ${p.price} Tk - Stock ${p.stock}</option>`;});}
 let sl=document.getElementById('stockList');if(sl&&pl)sl.innerHTML=pl.innerHTML;
-let codeWiseBody=document.getElementById('sellReportCodeWise');if(codeWiseBody){codeWiseBody.innerHTML='';let grouped=getCodeWiseReport();if(grouped.length===0){codeWiseBody.innerHTML='trtd colspan=7Kono Sell hoy naitdtr';}else{grouped.forEach(g={let expText=g.expTotal0`+${g.expTotal} Surprise Profit`g.expTotal0`${g.expTotal} Loss`'0';let expClass=g.expTotal0'tag-loss''tag-profit';let profitClass=g.profitTotal=0'tag-profit''tag-loss';codeWiseBody.innerHTML+=`tr style=background#FFFBEBtdb${g.code}bbrsmall${g.name}smalltdtd${g.qty}tdtd${g.askingTotal}tdtd${g.realTotal}tdtd${g.costTotal}tdtdspan class=${profitClass}${g.profitTotal} Tkspantdtdspan class=${expClass}${expText}spantdtr`;});}}
-let tbody=document.getElementById('sellReportTable');if(tbody){tbody.innerHTML='';if(sales.length===0){tbody.innerHTML='trtd colspan=7Kono Sell hoy naitdtr';}else{sales.forEach(s={let expText=s.expDiff0`+${s.expDiff} Surprise`s.expDiff0`${s.expDiff} Loss`'0';let expClass=s.expDiff0'tag-loss''tag-profit';let profitClass=s.realProfit=0'tag-profit''tag-loss';tbody.innerHTML+=`trtd${s.code}tdtd${s.listPrice}tdtd${s.sellPrice}tdtd${s.cost}tdtdspan class=${profitClass}${s.realProfit}spantdtdspan class=${expClass}${expText}spantdtd${s.date}tdtr`;});}let totP=sales.reduce((a,b)=a+(b.realProfit0),0);let totE=sales.reduce((a,b)=a+(b.expDiff0),0);let srb=document.getElementById('sellReportBox');if(srb) srb.innerHTML=`bTotal Real Profit ${totP} Tk  Total Expected Diff ${totE} TkbbrsmallExample A001 - Asking 1500, Real 1400, Costing 900 = Profit 500, Expected Loss 100small`;}
+let codeWiseBody=document.getElementById('sellReportCodeWise');if(codeWiseBody){codeWiseBody.innerHTML='';let grouped=getCodeWiseReport();if(grouped.length===0){codeWiseBody.innerHTML='<tr><td colspan="7">Kono Sell hoy nai</td></tr>';}else{grouped.forEach(g=>{let expText=g.expTotal>0?`+${g.expTotal} Surprise Profit`:g.expTotal<0?`${g.expTotal} Loss`:'0';let expClass=g.expTotal<0?'tag-loss':'tag-profit';let profitClass=g.profitTotal>=0?'tag-profit':'tag-loss';codeWiseBody.innerHTML+=`<tr style="background:#FFFBEB"><td><b>${g.code}</b><br><small>${g.name}</small></td><td>${g.qty}</td><td>${g.askingTotal}</td><td>${g.realTotal}</td><td>${g.costTotal}</td><td><span class="${profitClass}">${g.profitTotal} Tk</span></td><td><span class="${expClass}">${expText}</span></td></tr>`;});}}
+let tbody=document.getElementById('sellReportTable');if(tbody){tbody.innerHTML='';if(sales.length===0){tbody.innerHTML='<tr><td colspan="7">Kono Sell hoy nai</td></tr>';}else{sales.forEach(s=>{let expText=s.expDiff>0?`+${s.expDiff} Surprise`:s.expDiff<0?`${s.expDiff} Loss`:'0';let expClass=s.expDiff<0?'tag-loss':'tag-profit';let profitClass=s.realProfit>=0?'tag-profit':'tag-loss';tbody.innerHTML+=`<tr><td>${s.code}</td><td>${s.listPrice}</td><td>${s.sellPrice}</td><td>${s.cost}</td><td><span class="${profitClass}">${s.realProfit}</span></td><td><span class="${expClass}">${expText}</span></td><td>${s.date}</td></tr>`;});}let totP=sales.reduce((a,b)=>a+(b.realProfit||0),0);let totE=sales.reduce((a,b)=>a+(b.expDiff||0),0);let srb=document.getElementById('sellReportBox');if(srb) srb.innerHTML=`<b>Total Real Profit: ${totP} Tk | Total Expected Diff: ${totE} Tk</b><br><small>Example: A001 - Asking 1500, Real 1400, Costing 900 = Profit 500, Expected Loss 100</small>`;}
 updateSettingsUI();if(prods.length) fillSellPrice();
 };
-window.calcBillTotal=()={let t=(+document.getElementById('billRent').value0)+(+document.getElementById('billElec').value0)+(+document.getElementById('billNet').value0)+(+document.getElementById('billOthers').value0);let el=document.getElementById('billTotal');if(el) el.innerText='Total Monthly Bills '+t+' Tk';};
-['billRent','billElec','billNet','billOthers'].forEach(id={let el=document.getElementById(id);if(el) el.addEventListener('input',calcBillTotal);});
-window.addMonthlyBills=()={let d=document.getElementById('billDate').valuenew Date().toISOString().split('T')[0];let items=[{amt+document.getElementById('billRent').value0,reason'Monthly Rent',expType'Monthly Rent'},{amt+document.getElementById('billElec').value0,reason'Electricity Bill',expType'Electricity Bill'},{amt+document.getElementById('billNet').value0,reason'Net Bill',expType'Net Bill'},{amt+document.getElementById('billOthers').value0,reason'Others Bill',expType'Others Bill'}];let added=items.filter(x=x.amt0);if(!added.length) return alert('Ekta bill er amount dao');added.forEach(x=cOut.push({amtx.amt,reasonx.reason,dated,expTypex.expType}));let tot=added.reduce((s,x)=s+x.amt,0);saveAll();render();['billRent','billElec','billNet','billOthers','billDate'].forEach(i={let el=document.getElementById(i);if(el) el.value='';});document.getElementById('billTotal').innerText='Total Monthly Bills 0 Tk';alert('Monthly Bills Added '+tot+' Tk');};
-window.pushInvestHistory=(name,amt,date,type,note)={ investHistory.push({idDate.now().toString()+Math.random().toString().slice(2,5),namename,amtamt,datedate,typetype,notenote''}); };
-window.addMoreTo=(name)={let amt=prompt(name+ এ আরো কত টাকা যোগ করবেন Amount);if(!amt) return;let num=parseInt(amt);if(!num) return alert('Invalid');let date=prompt('Date',new Date().toISOString().split('T')[0])new Date().toISOString().split('T')[0];let ex=owners.find(o=o.name===name);if(ex){ex.total+=num;ex.lastDate=date;pushInvestHistory(name,num,date,'add','Add More');saveAll();render();alert(name+ এ +num+ Tk যোগ হলো - New Total +ex.total+ Tk);}};
-window.addOwner=()={let sel=document.getElementById('oSelect').value;let name=sel==='NEW'document.getElementById('oName').value.trim()sel;if(!name) return alert('Select Investor');let amt=parseInt(document.getElementById('oAmt').value);if(!amt) return alert('Amount Required');let date=document.getElementById('oDate').valuenew Date().toISOString().split('T')[0];let ex=owners.find(o=o.name===name);if(ex){ex.total+=amt;ex.lastDate=date;}else{owners.push({namename,totalamt,lastDatedate,color#F59E0B});}pushInvestHistory(name,amt,date,'add','Invest Add');saveAll();render();document.getElementById('oAmt').value='';document.getElementById('oName').value='';alert('Invest Added');};
-window.deductFromOwner=(name)={let amt=parseInt(prompt(name+ থেকে কত টাকা কাটবেন (Vul Add hole)));if(!amt) return;let date=prompt('Deduct Date',new Date().toISOString().split('T')[0])new Date().toISOString().split('T')[0];let reason=prompt('Reason','Vul kore beshi add hoise')'Vul kore beshi add hoise';let ex=owners.find(o=o.name===name);if(!ex) return;if(ex.totalamt) return alert('Total er cheye beshi katte parba na! Total '+ex.total);if(!confirm(name+ থেকে +amt+ Tk katbo Confirm)) return;ex.total-=amt;ex.lastDate=date;pushInvestHistory(name,amt,date,'deduct',reason);saveAll();render();alert('Deducted '+amt+' Tk  New Total '+ex.total);};
-window.deductInvestManual=()={let name=document.getElementById('dSelect').value;if(!name) return alert('Select Investor');let amt=parseInt(document.getElementById('dAmt').value);if(!amt) return alert('Amount dao');let date=document.getElementById('dDate').valuenew Date().toISOString().split('T')[0];let reason=document.getElementById('dReason').value'Vul kore beshi add hoise';let ex=owners.find(o=o.name===name);if(!ex) return;if(ex.totalamt) return alert('Total er cheye beshi katte parba na! Total '+ex.total);if(!confirm(name+ থেকে +amt+ Tk katbo)) return;ex.total-=amt;ex.lastDate=date;pushInvestHistory(name,amt,date,'deduct',reason);saveAll();render();document.getElementById('dAmt').value='';document.getElementById('dReason').value='';alert('Deducted '+amt+' Tk  New Total '+ex.total);};
-window.deductInvestEntry=(id)={if(!isAdmin) return alert('Admin Only');let h=investHistory.find(x=x.id===id);if(!h) return;if(h.type==='deduct'){ if(!confirm('Ei Deduct entry ta delete korbo Total e abar add hoye jabe.')) return; let ex=owners.find(o=o.name===h.name); if(ex) ex.total+=h.amt; investHistory=investHistory.filter(x=x.id!==id); saveAll(); render(); alert('Deduct Entry Deleted'); return; }if(!confirm(`${h.name} - ${h.date} - ${h.amt} Tk ei entry ta Deduct  Delete korbo`)) return;let ex=owners.find(o=o.name===h.name); if(ex) ex.total-=h.amt; if(ex && ex.total0) ex.total=0;investHistory=investHistory.filter(x=x.id!==id); saveAll(); render(); alert('Entry Deducted  Deleted. New Total '+(exex.total0));};
-window.editInvestEntry=(id)={if(!isAdmin) return alert('Admin Only');let h=investHistory.find(x=x.id===id);if(!h) return;let newAmt=parseInt(prompt('Amount Edit',h.amt));if(!newAmt) return;let newDate=prompt('Date Edit',h.date)h.date;let newNote=prompt('Note Edit',h.note)h.note;let ex=owners.find(o=o.name===h.name);if(ex){ if(h.type==='add') ex.total = ex.total - h.amt + newAmt; else ex.total = ex.total + h.amt - newAmt; }h.amt=newAmt;h.date=newDate;h.note=newNote;saveAll();render();alert('Invest History Edited');};
-window.addOut=()={let amt=parseInt(document.getElementById('outAmt').value);if(!amt) return alert('Amount Required');let reason=document.getElementById('outR').value.trim();if(!reason) return alert('Reason Required');let date=document.getElementById('outDate').valuenew Date().toISOString().split('T')[0];let type=document.getElementById('expType').value'Daily';cOut.push({amtamt,reasonreason,datedate,expTypetype});saveAll();render();document.getElementById('outAmt').value='';document.getElementById('outR').value='';alert('Expense Added'+(amt=BIG_LIMIT' - 🚨 BIG EXPENSE 20000+ - Big Tab e check koro'''));};
-window.addSell=()={let prodId=document.getElementById('sellSel').value;if(!prodId) return alert('Select Product');let qty=parseInt(document.getElementById('sellQty').value)1;let date=document.getElementById('sellDate').valuenew Date().toISOString().split('T')[0];let prod=prods.find(p=p.id===prodId);if(!prod) return alert('Not found');if(prod.stockqty) return alert('Stock Low - Only '+prod.stock);let actual=parseInt(document.getElementById('sellPrice').value)prod.price;let cost=prod.cost0;let list=prod.price0;let realProfit=(actual-cost)qty;let expDiff=(actual-list)qty;prod.stock-=qty;let total=actualqty;sales.push({nameprod.name,codeprod.code,qtyqty,totaltotal,datedate,listPricelist,sellPriceactual,costcost,realProfitrealProfit,expDiffexpDiff});saveAll();render();document.getElementById('sellQty').value=1;document.getElementById('sellPrice').value='';document.getElementById('sellDate').value='';document.getElementById('sellInfo').innerText='';alert(`✅ Sell Done ${prod.code} - ${total} Tk`);};
-window.addProd=()={let code=document.getElementById('pCode').value.trim();if(!code) return alert('Code Required');let name=document.getElementById('pName').value.trim();if(!name) return alert('Name Required');let price=parseInt(document.getElementById('pPrice').value);if(!price) return alert('Price Required');let cost=parseInt(document.getElementById('pCost').value)0;let stock=parseInt(document.getElementById('pStock').value)0;let id=Date.now().toString();prods.push({idid,codecode,namename,priceprice,costcost,stockstock});saveAll();render();document.getElementById('pCode').value='';document.getElementById('pName').value='';document.getElementById('pPrice').value='';document.getElementById('pCost').value='';document.getElementById('pStock').value='';alert('Product Added '+code+' - '+name);};
-window.editProduct=(i)={if(!isAdmin) return alert('Admin Only');let p=prods[i];let code=prompt('Code',p.code)p.code;let name=prompt('Name',p.name)p.name;let price=parseInt(prompt('Asking Price',p.price))p.price;let cost=parseInt(prompt('Costing Price',p.cost0));if(isNaN(cost)) cost=p.cost0;let stock=parseInt(prompt('Stock',p.stock))p.stock;prods[i]={...p,codecode,namename,priceprice,costcost,stockstock};saveAll();render();};
-window.addStock=(i)={let qty=parseInt(prompt('Add Stock Qty',10));if(!qty) return;prods[i].stock+=qty;saveAll();render();alert('Stock Added +'+qty);};
-window.editExpense=(i)={if(!isAdmin) return alert('Admin Only');let c=cOut[i];let amt=parseInt(prompt('Amount',c.amt))c.amt;let reason=prompt('Reason',c.reason)c.reason;let date=prompt('Date',c.date)c.date;cOut[i]={amtamt,reasonreason,datedate,expTypec.expType};saveAll();render();};
-window.deleteExpense=(i)={if(!isAdmin) return alert('Admin Only');if(!settings.allowDelete) return alert('Delete Disabled');if(settings.confirmDelete && !confirm('Delete this expense')) return;if(settings.typeDelete){let t=prompt('Type DELETE');if(t!=='DELETE') return;}cOut.splice(i,1);saveAll();render();};
-window.deleteSell=(i)={if(!isAdmin) return alert('Admin Only');if(!confirm('Delete this sell Stock will be restored')) return;let p=prods.find(x=x.code===sales[i].code);if(p) p.stock+=sales[i].qty;sales.splice(i,1);saveAll();render();};
-window.updateSettingsUI=()={let map={editToggle'allowEdit',editConfirmToggle'confirmEdit',editInvestToggle'editInvest',editProdToggle'editProduct',delToggle'allowDelete',delConfirmToggle'confirmDelete',delTypeToggle'typeDelete',notifToggle'notifications',backupToggle'dailyBackup'};Object.entries(map).forEach(([id,key])={let el=document.getElementById(id);if(el){if(settings[key])el.classList.add('on');else el.classList.remove('on');}});let as=document.getElementById('adminStatus');if(as) as.innerText=isAdmin'✅ Admin Logged In''🔒 Not Logged In';let ai=document.getElementById('adminInfo');if(ai)ai.innerText=isAdmin'✅ Admin Active '+ADMIN_EMAIL'Only '+ADMIN_EMAIL+' can editdelete';};
-window.toggleSet=(key)={if(!isAdmin&&key!=='notifications'&&key!=='dailyBackup'){alert('Admin Only');return;}settings[key]=!settings[key];localStorage.setItem('manor_settings_exact',JSON.stringify(settings));updateSettingsUI();};
-window.adminLogin=()={let e=prompt('Admin Email');if(e&&e.toLowerCase().trim()===ADMIN_EMAIL.toLowerCase()){isAdmin=true;localStorage.setItem('isAdmin','1');alert('Admin Login Success');render();}else alert('Only '+ADMIN_EMAIL);};
-window.logoutAdmin=()={isAdmin=false;localStorage.removeItem('isAdmin');render();};
-window.saveNotifEmail=()={let email=document.getElementById('notifEmail').value;localStorage.setItem('manor_notif_email',email);alert('Saved '+email);document.getElementById('notifLog').innerHTML+=`brTest Sent to ${email}`;};
-window.exportData=()={let t=getTotals();let data={productsprods,cashOutcOut,salessales,ownersowners,investHistoryinvestHistory,settingssettings,summary{totalInvestt.totInvest,totalExpenset.totExp,totalSellt.totSell,remainingt.rem},timestampnew Date().toISOString()};let blob=new Blob([JSON.stringify(data,null,2)],{type'applicationjson'});let url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='MANOR_'+new Date().toISOString().split('T')[0]+'.json';a.click();};
-window.importData=()={let input=document.createElement('input');input.type='file';input.accept='.json';input.onchange=(e)={let file=e.target.files[0];let reader=new FileReader();reader.onload=(ev)={try{let data=JSON.parse(ev.target.result);if(data.owners)owners=data.owners;if(data.cashOut)cOut=data.cashOut;if(data.sales)sales=data.sales;if(data.products)prods=data.products;if(data.investHistory)investHistory=data.investHistory;saveAll();render();alert('Imported');}catch(err){alert('Invalid');}};reader.readAsText(file);};input.click();};
-window.editAllData=()={if(!isAdmin) return alert('Admin Only');let editor=document.getElementById('dataEditor');let btn=document.getElementById('saveDataBtn');editor.style.display='block';btn.style.display='block';editor.value=JSON.stringify({productsprods,cashOutcOut,salessales,ownersowners,investHistoryinvestHistory},null,2);};
-window.saveEditedData=()={if(!isAdmin) return alert('Admin Only');try{let data=JSON.parse(document.getElementById('dataEditor').value);if(data.owners)owners=data.owners;if(data.cashOut)cOut=data.cashOut;if(data.sales)sales=data.sales;if(data.products)prods=data.products;if(data.investHistory)investHistory=data.investHistory;saveAll();render();alert('Saved');document.getElementById('dataEditor').style.display='none';document.getElementById('saveDataBtn').style.display='none';}catch(e){alert('Invalid JSON '+e.message);}};
-window.deleteAllData=()={if(!isAdmin) return alert('Admin Only');let conf=prompt('Type DELETE');if(conf!=='DELETE') return;exportData();localStorage.removeItem('manor_local_final');alert('Deleted - Backup Created');location.reload();};
-window.sendBackupNow=()={let email=document.getElementById('backupEmail').valueADMIN_EMAIL;localStorage.setItem('manor_last_backup',new Date().toISOString());document.getElementById('backupLog').innerHTML=`Backup Sent Now to ${email}brTime ${new Date().toLocaleString()}brEnsured Everyday`;alert('Backup Sent to '+email);};
-window.scheduleBackup=()={let time=document.getElementById('backupTime').value;let email=document.getElementById('backupEmail').valueADMIN_EMAIL;localStorage.setItem('manor_backup_time',time);localStorage.setItem('manor_backup_email',email);localStorage.setItem('manor_backup_enabled','1');document.getElementById('backupLog').innerHTML=`Scheduled Daily at ${time}brTo ${email}brEnsured Everyday 1 time`;alert('Scheduled at '+time+' to '+email);};
-window.saveAllSettings=()={localStorage.setItem('manor_settings_exact',JSON.stringify(settings));saveAll();alert('All Settings Saved');};
-window.saveAll=()={localStorage.setItem('manor_local_final',JSON.stringify({productsprods,cashOutcOut,salessales,ownersowners,investHistoryinvestHistory}));saveOnline();};
-window.saveOnline=async()={let data={productsprods,cashOutcOut,salessales,ownersowners,investHistoryinvestHistory,settingssettings,lastUpdatenew Date().toISOString(),versionV13.4};try{await setDoc(DOC_REF,data);let fb=document.getElementById('fbStatus');if(fb) fb.innerText='✅ Synced';}catch(e){let fb=document.getElementById('fbStatus');if(fb) fb.innerText='Offline Ready';}};
-document.getElementById('oSelect').addEventListener('change',(e)={document.getElementById('oName').style.display=(e.target.value==='NEW'e.target.value==='')'block''none';});
-let local=JSON.parse(localStorage.getItem('manor_local_final')'null');if(local&&local.owners){prods=local.productsprods;cOut=local.cashOutcOut;sales=local.salessales;owners=local.ownersowners; if(local.investHistory) investHistory=local.investHistory;}
+window.calcBillTotal=()=>{let t=(+document.getElementById('billRent').value||0)+(+document.getElementById('billElec').value||0)+(+document.getElementById('billNet').value||0)+(+document.getElementById('billOthers').value||0);let el=document.getElementById('billTotal');if(el) el.innerText='Total Monthly Bills: '+t+' Tk';};
+['billRent','billElec','billNet','billOthers'].forEach(id=>{let el=document.getElementById(id);if(el) el.addEventListener('input',calcBillTotal);});
+window.addMonthlyBills=()=>{let d=document.getElementById('billDate').value||new Date().toISOString().split('T')[0];let items=[{amt:+document.getElementById('billRent').value||0,reason:'Monthly Rent',expType:'Monthly Rent'},{amt:+document.getElementById('billElec').value||0,reason:'Electricity Bill',expType:'Electricity Bill'},{amt:+document.getElementById('billNet').value||0,reason:'Net Bill',expType:'Net Bill'},{amt:+document.getElementById('billOthers').value||0,reason:'Others Bill',expType:'Others Bill'}];let added=items.filter(x=>x.amt>0);if(!added.length) return alert('Ekta bill er amount dao');added.forEach(x=>cOut.push({amt:x.amt,reason:x.reason,date:d,expType:x.expType}));let tot=added.reduce((s,x)=>s+x.amt,0);saveAll();render();['billRent','billElec','billNet','billOthers','billDate'].forEach(i=>{let el=document.getElementById(i);if(el) el.value='';});document.getElementById('billTotal').innerText='Total Monthly Bills: 0 Tk';alert('Monthly Bills Added: '+tot+' Tk');};
+window.pushInvestHistory=(name,amt,date,type,note)=>{ investHistory.push({id:Date.now().toString()+Math.random().toString().slice(2,5),name:name,amt:amt,date:date,type:type,note:note||''}); };
+window.addMoreTo=(name)=>{let amt=prompt(name+" এ আরো কত টাকা যোগ করবেন? Amount:");if(!amt) return;let num=parseInt(amt);if(!num) return alert('Invalid');let date=prompt('Date:',new Date().toISOString().split('T')[0])||new Date().toISOString().split('T')[0];let ex=owners.find(o=>o.name===name);if(ex){ex.total+=num;ex.lastDate=date;pushInvestHistory(name,num,date,'add','Add More');saveAll();render();alert(name+" এ "+num+" Tk যোগ হলো - New Total: "+ex.total+" Tk");}};
+window.addOwner=()=>{let sel=document.getElementById('oSelect').value;let name=sel==='NEW'?document.getElementById('oName').value.trim():sel;if(!name) return alert('Select Investor');let amt=parseInt(document.getElementById('oAmt').value);if(!amt) return alert('Amount Required');let date=document.getElementById('oDate').value||new Date().toISOString().split('T')[0];let ex=owners.find(o=>o.name===name);if(ex){ex.total+=amt;ex.lastDate=date;}else{owners.push({name:name,total:amt,lastDate:date,color:"#F59E0B"});}pushInvestHistory(name,amt,date,'add','Invest Add');saveAll();render();document.getElementById('oAmt').value='';document.getElementById('oName').value='';alert('Invest Added');};
+window.deductFromOwner=(name)=>{let amt=parseInt(prompt(name+" থেকে কত টাকা কাটবেন? (Vul Add hole)"));if(!amt) return;let date=prompt('Deduct Date:',new Date().toISOString().split('T')[0])||new Date().toISOString().split('T')[0];let reason=prompt('Reason:','Vul kore beshi add hoise')||'Vul kore beshi add hoise';let ex=owners.find(o=>o.name===name);if(!ex) return;if(ex.total<amt) return alert('Total er cheye beshi katte parba na! Total: '+ex.total);if(!confirm(name+" থেকে "+amt+" Tk katbo? Confirm?")) return;ex.total-=amt;ex.lastDate=date;pushInvestHistory(name,amt,date,'deduct',reason);saveAll();render();alert('Deducted: '+amt+' Tk | New Total: '+ex.total);};
+window.deductInvestManual=()=>{let name=document.getElementById('dSelect').value;if(!name) return alert('Select Investor');let amt=parseInt(document.getElementById('dAmt').value);if(!amt) return alert('Amount dao');let date=document.getElementById('dDate').value||new Date().toISOString().split('T')[0];let reason=document.getElementById('dReason').value||'Vul kore beshi add hoise';let ex=owners.find(o=>o.name===name);if(!ex) return;if(ex.total<amt) return alert('Total er cheye beshi katte parba na! Total: '+ex.total);if(!confirm(name+" থেকে "+amt+" Tk katbo?")) return;ex.total-=amt;ex.lastDate=date;pushInvestHistory(name,amt,date,'deduct',reason);saveAll();render();document.getElementById('dAmt').value='';document.getElementById('dReason').value='';alert('Deducted: '+amt+' Tk | New Total: '+ex.total);};
+window.deductInvestEntry=(id)=>{if(!isAdmin) return alert('Admin Only');let h=investHistory.find(x=>x.id===id);if(!h) return;if(h.type==='deduct'){ if(!confirm('Ei Deduct entry ta delete korbo? Total e abar add hoye jabe.')) return; let ex=owners.find(o=>o.name===h.name); if(ex) ex.total+=h.amt; investHistory=investHistory.filter(x=>x.id!==id); saveAll(); render(); alert('Deduct Entry Deleted'); return; }if(!confirm(`${h.name} - ${h.date} - ${h.amt} Tk ei entry ta Deduct / Delete korbo?`)) return;let ex=owners.find(o=>o.name===h.name); if(ex) ex.total-=h.amt; if(ex && ex.total<0) ex.total=0;investHistory=investHistory.filter(x=>x.id!==id); saveAll(); render(); alert('Entry Deducted / Deleted. New Total: '+(ex?ex.total:0));};
+window.editInvestEntry=(id)=>{if(!isAdmin) return alert('Admin Only');let h=investHistory.find(x=>x.id===id);if(!h) return;let newAmt=parseInt(prompt('Amount Edit:',h.amt));if(!newAmt) return;let newDate=prompt('Date Edit:',h.date)||h.date;let newNote=prompt('Note Edit:',h.note)||h.note;let ex=owners.find(o=>o.name===h.name);if(ex){ if(h.type==='add') ex.total = ex.total - h.amt + newAmt; else ex.total = ex.total + h.amt - newAmt; }h.amt=newAmt;h.date=newDate;h.note=newNote;saveAll();render();alert('Invest History Edited');};
+window.addOut=()=>{let amt=parseInt(document.getElementById('outAmt').value);if(!amt) return alert('Amount Required');let reason=document.getElementById('outR').value.trim();if(!reason) return alert('Reason Required');let date=document.getElementById('outDate').value||new Date().toISOString().split('T')[0];let type=document.getElementById('expType').value||'Daily';cOut.push({amt:amt,reason:reason,date:date,expType:type});saveAll();render();document.getElementById('outAmt').value='';document.getElementById('outR').value='';alert('Expense Added'+(amt>=BIG_LIMIT?' - 🚨 BIG EXPENSE 20000+ - Big Tab e check koro':''));};
+window.addSell=()=>{let prodId=document.getElementById('sellSel').value;if(!prodId) return alert('Select Product');let qty=parseInt(document.getElementById('sellQty').value)||1;let date=document.getElementById('sellDate').value||new Date().toISOString().split('T')[0];let prod=prods.find(p=>p.id===prodId);if(!prod) return alert('Not found');if(prod.stock<qty) return alert('Stock Low - Only '+prod.stock);let actual=parseInt(document.getElementById('sellPrice').value)||prod.price;let cost=prod.cost||0;let list=prod.price||0;let realProfit=(actual-cost)*qty;let expDiff=(actual-list)*qty;prod.stock-=qty;let total=actual*qty;sales.push({name:prod.name,code:prod.code,qty:qty,total:total,date:date,listPrice:list,sellPrice:actual,cost:cost,realProfit:realProfit,expDiff:expDiff});saveAll();render();document.getElementById('sellQty').value=1;document.getElementById('sellPrice').value='';document.getElementById('sellDate').value='';document.getElementById('sellInfo').innerText='';alert(`✅ Sell Done: ${prod.code} - ${total} Tk`);};
+window.addProd=()=>{let code=document.getElementById('pCode').value.trim();if(!code) return alert('Code Required');let name=document.getElementById('pName').value.trim();if(!name) return alert('Name Required');let price=parseInt(document.getElementById('pPrice').value);if(!price) return alert('Price Required');let cost=parseInt(document.getElementById('pCost').value)||0;let stock=parseInt(document.getElementById('pStock').value)||0;let id=Date.now().toString();prods.push({id:id,code:code,name:name,price:price,cost:cost,stock:stock});saveAll();render();document.getElementById('pCode').value='';document.getElementById('pName').value='';document.getElementById('pPrice').value='';document.getElementById('pCost').value='';document.getElementById('pStock').value='';alert('Product Added: '+code+' - '+name);};
+window.editProduct=(i)=>{if(!isAdmin) return alert('Admin Only');let p=prods[i];let code=prompt('Code:',p.code)||p.code;let name=prompt('Name:',p.name)||p.name;let price=parseInt(prompt('Asking Price:',p.price))||p.price;let cost=parseInt(prompt('Costing Price:',p.cost||0));if(isNaN(cost)) cost=p.cost||0;let stock=parseInt(prompt('Stock:',p.stock))||p.stock;prods[i]={...p,code:code,name:name,price:price,cost:cost,stock:stock};saveAll();render();};
+window.addStock=(i)=>{let qty=parseInt(prompt('Add Stock Qty:',"10"));if(!qty) return;prods[i].stock+=qty;saveAll();render();alert('Stock Added: +'+qty);};
+window.editExpense=(i)=>{if(!isAdmin) return alert('Admin Only');let c=cOut[i];let amt=parseInt(prompt('Amount:',c.amt))||c.amt;let reason=prompt('Reason:',c.reason)||c.reason;let date=prompt('Date:',c.date)||c.date;cOut[i]={amt:amt,reason:reason,date:date,expType:c.expType};saveAll();render();};
+window.deleteExpense=(i)=>{if(!isAdmin) return alert('Admin Only');if(!settings.allowDelete) return alert('Delete Disabled');if(settings.confirmDelete && !confirm('Delete this expense?')) return;if(settings.typeDelete){let t=prompt('Type DELETE:');if(t!=='DELETE') return;}cOut.splice(i,1);saveAll();render();};
+window.deleteSell=(i)=>{if(!isAdmin) return alert('Admin Only');if(!confirm('Delete this sell? Stock will be restored')) return;let p=prods.find(x=>x.code===sales[i].code);if(p) p.stock+=sales[i].qty;sales.splice(i,1);saveAll();render();};
+window.updateSettingsUI=()=>{let map={editToggle:'allowEdit',editConfirmToggle:'confirmEdit',editInvestToggle:'editInvest',editProdToggle:'editProduct',delToggle:'allowDelete',delConfirmToggle:'confirmDelete',delTypeToggle:'typeDelete',notifToggle:'notifications',backupToggle:'dailyBackup'};Object.entries(map).forEach(([id,key])=>{let el=document.getElementById(id);if(el){if(settings[key])el.classList.add('on');else el.classList.remove('on');}});let as=document.getElementById('adminStatus');if(as) as.innerText=isAdmin?'✅ Admin Logged In':'🔒 Not Logged In';let ai=document.getElementById('adminInfo');if(ai)ai.innerText=isAdmin?'✅ Admin Active: '+ADMIN_EMAIL:'Only '+ADMIN_EMAIL+' can edit/delete';};
+window.toggleSet=(key)=>{if(!isAdmin&&key!=='notifications'&&key!=='dailyBackup'){alert('Admin Only');return;}settings[key]=!settings[key];localStorage.setItem('manor_settings_exact',JSON.stringify(settings));updateSettingsUI();};
+window.adminLogin=()=>{let e=prompt('Admin Email:');if(e&&e.toLowerCase().trim()===ADMIN_EMAIL.toLowerCase()){isAdmin=true;localStorage.setItem('isAdmin','1');alert('Admin Login Success');render();}else alert('Only '+ADMIN_EMAIL);};
+window.logoutAdmin=()=>{isAdmin=false;localStorage.removeItem('isAdmin');render();};
+window.saveNotifEmail=()=>{let email=document.getElementById('notifEmail').value;localStorage.setItem('manor_notif_email',email);alert('Saved: '+email);document.getElementById('notifLog').innerHTML+=`<br>Test Sent to ${email}`;};
+window.exportData=()=>{let t=getTotals();let data={products:prods,cashOut:cOut,sales:sales,owners:owners,investHistory:investHistory,settings:settings,summary:{totalInvest:t.totInvest,totalExpense:t.totExp,totalSell:t.totSell,remaining:t.rem},timestamp:new Date().toISOString()};let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='MANOR_'+new Date().toISOString().split('T')[0]+'.json';a.click();};
+window.importData=()=>{let input=document.createElement('input');input.type='file';input.accept='.json';input.onchange=(e)=>{let file=e.target.files[0];let reader=new FileReader();reader.onload=(ev)=>{try{let data=JSON.parse(ev.target.result);if(data.owners)owners=data.owners;if(data.cashOut)cOut=data.cashOut;if(data.sales)sales=data.sales;if(data.products)prods=data.products;if(data.investHistory)investHistory=data.investHistory;saveAll();render();alert('Imported');}catch(err){alert('Invalid');}};reader.readAsText(file);};input.click();};
+window.editAllData=()=>{if(!isAdmin) return alert('Admin Only');let editor=document.getElementById('dataEditor');let btn=document.getElementById('saveDataBtn');editor.style.display='block';btn.style.display='block';editor.value=JSON.stringify({products:prods,cashOut:cOut,sales:sales,owners:owners,investHistory:investHistory},null,2);};
+window.saveEditedData=()=>{if(!isAdmin) return alert('Admin Only');try{let data=JSON.parse(document.getElementById('dataEditor').value);if(data.owners)owners=data.owners;if(data.cashOut)cOut=data.cashOut;if(data.sales)sales=data.sales;if(data.products)prods=data.products;if(data.investHistory)investHistory=data.investHistory;saveAll();render();alert('Saved');document.getElementById('dataEditor').style.display='none';document.getElementById('saveDataBtn').style.display='none';}catch(e){alert('Invalid JSON: '+e.message);}};
+window.deleteAllData=()=>{if(!isAdmin) return alert('Admin Only');let conf=prompt('Type DELETE:');if(conf!=='DELETE') return;exportData();localStorage.removeItem('manor_local_final');alert('Deleted - Backup Created');location.reload();};
+window.sendBackupNow=()=>{let email=document.getElementById('backupEmail').value||ADMIN_EMAIL;localStorage.setItem('manor_last_backup',new Date().toISOString());document.getElementById('backupLog').innerHTML=`Backup Sent Now to ${email}<br>Time: ${new Date().toLocaleString()}<br>Ensured Everyday`;alert('Backup Sent to '+email);};
+window.scheduleBackup=()=>{let time=document.getElementById('backupTime').value;let email=document.getElementById('backupEmail').value||ADMIN_EMAIL;localStorage.setItem('manor_backup_time',time);localStorage.setItem('manor_backup_email',email);localStorage.setItem('manor_backup_enabled','1');document.getElementById('backupLog').innerHTML=`Scheduled Daily at ${time}<br>To: ${email}<br>Ensured Everyday 1 time`;alert('Scheduled at '+time+' to '+email);};
+window.saveAllSettings=()=>{localStorage.setItem('manor_settings_exact',JSON.stringify(settings));saveAll();alert('All Settings Saved');};
+window.saveAll=()=>{localStorage.setItem('manor_local_final',JSON.stringify({products:prods,cashOut:cOut,sales:sales,owners:owners,investHistory:investHistory}));saveOnline();};
+window.saveOnline=async()=>{let data={products:prods,cashOut:cOut,sales:sales,owners:owners,investHistory:investHistory,settings:settings,lastUpdate:new Date().toISOString(),version:"V13.4"};try{await setDoc(DOC_REF,data);let fb=document.getElementById('fbStatus');if(fb) fb.innerText='✅ Synced';}catch(e){let fb=document.getElementById('fbStatus');if(fb) fb.innerText='Offline Ready';}};
+document.getElementById('oSelect').addEventListener('change',(e)=>{document.getElementById('oName').style.display=(e.target.value==='NEW'||e.target.value==='')?'block':'none';});
+let local=JSON.parse(localStorage.getItem('manor_local_final')||'null');if(local&&local.owners){prods=local.products||prods;cOut=local.cashOut||cOut;sales=local.sales||sales;owners=local.owners||owners; if(local.investHistory) investHistory=local.investHistory;}
 render();try{let snap=await getDoc(DOC_REF);if(snap.exists()){let d=snap.data();if(d.owners)owners=d.owners;if(d.cashOut)cOut=d.cashOut;if(d.sales)sales=d.sales;if(d.products)prods=d.products;if(d.investHistory)investHistory=d.investHistory;if(d.settings)settings={...settings,...d.settings};render();}}catch(e){}
-script
-body
-html
+</script>
+</body>
+</html>
