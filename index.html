@@ -45,15 +45,31 @@ input,select,textarea{width:100%;padding:12px;border-radius:10px;border:2px soli
 h2{font-size:20px;margin:3px 0} h3{font-size:17px}
 #invHist,#coList,#sellHist,#prodList,#repList,#exHist,#stockHist{max-height:48dvh;overflow-y:auto}
 #p-stock{padding:10px}
-/* RIGHT SIDE E NIYE ASA - KETE JAWA OPTION */
 #topSizeRem{text-align:right;margin-left:auto}
 .stock-top-flex{display:flex;gap:8px;align-items:flex-start}
-@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}.logo{font-size:44px}#dash .card{min-height:82px;padding:14px;font-size:16px}}
+/* === MOBILE COMPACT - SUDHU 4 TA TAB - PC TE KICHU CHANGE HOBE NA === */
+@media(max-width:600px){
+.grid{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}.logo{font-size:44px}#dash .card{min-height:82px;padding:14px;font-size:16px}
+#p-prod,#p-stock,#p-exchange,#p-settings{padding:6px;padding-top:2px;padding-bottom:8px;overflow-y:auto}
+#p-prod .bismillah-small,#p-stock .bismillah-small,#p-exchange .bismillah-small,#p-settings .bismillah-small{display:none}
+#p-prod h2,#p-stock h2,#p-exchange h2,#p-settings h2{font-size:16px;margin:2px 0 4px;line-height:1.2}
+#p-prod .back,#p-stock .back,#p-exchange .back,#p-settings .back{padding:5px 10px;font-size:13px;margin-bottom:4px}
+#p-prod .box,#p-stock .box,#p-exchange .box,#p-settings .box{padding:7px;margin-bottom:5px;border-radius:10px;font-size:13px}
+#p-prod input,#p-prod select,#p-stock input,#p-stock select,#p-exchange input,#p-exchange select,#p-settings input,#p-settings select{padding:7px;font-size:14px;margin-bottom:4px;border-radius:8px}
+#p-prod .lbl,#p-stock .lbl,#p-exchange .lbl{font-size:12px;margin:3px 0 2px}
+#p-prod .btn,#p-stock .btn,#p-exchange .btn,#p-settings .btn{padding:9px;font-size:14px;margin-top:4px}
+#p-prod .size-grid,#p-stock .size-grid,#p-exchange .size-grid{gap:4px}
+#p-prod .size-box,#p-stock .size-box,#p-exchange .size-box{padding:3px;font-size:12px}
+#p-prod .size-box input,#p-stock .size-box input,#p-exchange .size-box input{padding:6px;font-size:14px;margin-top:2px}
+#p-stock .sell-total-box{padding:6px}
+#p-stock .sell-total-box b{font-size:18px}
+#p-stock #topSizeRem{font-size:13px!important;padding:5px!important;line-height:1.4!important}
+#p-prod #prodList,#p-stock #stockHist,#p-stock #sellHist,#p-exchange #exHist{max-height:220px;overflow-y:auto}
+}
 </style>
 </head>
 <body>
 <div id="kbBar" onclick="hideKB()">⌨️ KEYBOARD LUKAO - EKHANE CHAP DAO</div>
-
 <div id="splash" class="splash">
 <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <div class="logo">MANOR</div>
@@ -62,7 +78,6 @@ h2{font-size:20px;margin:3px 0} h3{font-size:17px}
 <button class="enter" style="background:#fff;color:#111" onclick="loginViewer()">VIEWER</button>
 <div id="roleShow" style="margin-top:10px;font-weight:800;font-size:16px"></div>
 </div>
-
 <div id="dash" class="page">
 <div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <h2>MANOR V38 <span id="roleBadge"></span></h2>
@@ -82,23 +97,14 @@ h2{font-size:20px;margin:3px 0} h3{font-size:17px}
 <button class="btn" style="background:#111" onclick="logout()">Logout / Role Change</button>
 <button class="btn" style="background:#111" onclick="forceLoadFromFirebase()">🔥 Firebase Theke Data Ano</button>
 </div>
-
 <div id="p-hisab" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Calculation</h2><div id="hisabBox"></div><div class="box">Invest <b id="calcInvest"></b> | Sell <b id="calcSell"></b><br>TOTAL IN <b id="calcIn"></b><br>Expense <b id="calcExp"></b><br>TOTAL OUT <b id="calcOut"></b><br><b id="calcRem"></b><div id="calcDetail"></div></div><div class="box"><b>SIZE WISE REMAINING</b><div id="calcSizeRem" class="size-grid"></div></div><button class="btn xlsx" onclick="exportHisabXLSX()">Download Hisab XLSX</button></div>
-
 <div id="p-invest" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Invest</h2><div class="box admin-only"><div class="lbl">Add Invest (IN)</div><select id="oSel"><option value="Md.Mostofa Jamal">Md.Mostofa Jamal</option><option value="Md.Raihan Mahmud">Md.Raihan Mahmud</option><option value="Md.Riazul Hasan">Md.Riazul Hasan</option><option value="NEW">Jog+ New</option></select><input id="oName" placeholder="New Name" style="display:none"><input id="oAmt" type="number" placeholder="Amount *"><input id="oDate" type="date"><input id="oReason" placeholder="Reason *"><button class="btn" style="background:#111" onclick="addInvest()">Add Invest</button></div><div class="box"><b>History</b><div id="ownerList"></div><div id="invHist"></div></div><button class="btn xlsx" onclick="exportInvestXLSX()">Download Invest XLSX</button></div>
-
 <div id="p-exp" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Expenses</h2><div class="box admin-only"><select id="expType"><option>Fixed</option><option>Asset</option><option>Daily</option><option>Monthly Rent</option><option>Electricity Bill</option><option>Net Bill</option><option>Others Bill</option><option>Rack</option><option>Mistry</option><option>Locker</option></select><input id="outR" placeholder="Reason *"><input id="outAmt" type="number" placeholder="Amount *"><input id="outMemoImg" type="file" accept="image/*" onchange="onMemoImgChange(this)"><div id="memoPreview"></div><input id="outDate" type="date"><button class="btn" style="background:#EF4444" onclick="addExp()">Add Expense</button></div><div class="box"><b>Expense List - <span id="expSum"></span></b><div id="coList"></div></div><button class="btn xlsx" onclick="exportExpenseXLSX()">Download Expense XLSX</button></div>
-
 <div id="p-prod" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Products</h2><div class="box admin-only"><input id="pCode" placeholder="Code *"><input id="pName" placeholder="Name *"><input id="pPrice" type="number" placeholder="Price *"><input id="pCost" type="number" placeholder="Costing"><div class="lbl">SIZE WISE QUANTITY *</div><div class="size-grid"><div class="size-box">S<input id="p_S" type="number" oninput="calcProdTotal()"></div><div class="size-box">M<input id="p_M" type="number" oninput="calcProdTotal()"></div><div class="size-box">L<input id="p_L" type="number" oninput="calcProdTotal()"></div><div class="size-box">XL<input id="p_XL" type="number" oninput="calcProdTotal()"></div><div class="size-box">XXL<input id="p_XXL" type="number" oninput="calcProdTotal()"></div></div><div id="prodTotalShow">TOTAL QUANTITY = 0 Nos</div><input id="pImg" type="file" accept="image/*" onchange="onImgChange(this)"><div id="imgPreview"></div><input id="pDate" type="date"><input id="pReason" placeholder="Reason *"><button class="btn" style="background:#111" onclick="addProd()">Add Product</button></div><div id="prodList"></div><button class="btn xlsx" onclick="exportProductXLSX()">Download Products XLSX</button></div>
-
 <div id="p-stock" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Stock OUT Only - OUT = SELL</h2><div class="box"><div id="stockTop"></div><div style="display:flex;gap:10px;align-items:flex-start"><div id="stockImgTop"></div><div style="flex:1"><select id="sellSel" onchange="onSellChange()"></select><div id="topSizeRem" style="background:#111;color:#fff;border-radius:10px;padding:8px;margin-top:6px;font-weight:900;font-size:15px;line-height:1.6;text-align:right;margin-left:auto"></div></div></div><div id="sellImg"></div><div id="sellInfo"></div><div id="stockCur"></div><div class="sell-total-box"><h3>SELL TOTAL TAKA</h3><b id="sellTotalTop">0 Tk</b><div id="sellTotalDetail"></div></div><input id="stockOutPrice" type="number" placeholder="OUT / Sell Price"><input id="outDateStock" type="date"><input id="outReasonStock" placeholder="OUT / Sell Reason *"><div class="lbl">OUT / Sell Qty</div><div class="size-grid"><div class="size-box">S<input id="out_S" type="number"></div><div class="size-box">M<input id="out_M" type="number"></div><div class="size-box">L<input id="out_L" type="number"></div><div class="size-box">XL<input id="out_XL" type="number"></div><div class="size-box">XXL<input id="out_XXL" type="number"></div></div><button class="btn" style="background:#111" onclick="stockOutSell()">OUT + SELL Confirm</button></div><div class="box"><b>SIZE WISE REMAINING</b><div id="remGrid" class="size-grid"></div><div id="remTotal"></div><div id="remDetail"></div></div><div class="box"><b>Stock History</b><div id="stockHist"></div><b>Sell History</b><div id="sellHist"></div></div></div>
-
 <div id="p-sell" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Sell Report</h2><div class="box"><div id="repSummary"></div></div><div id="repList"></div><button class="btn xlsx" onclick="exportSellXLSX()">Download Sell XLSX</button></div>
-
 <div id="p-exchange" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>🔄 Exchange Product</h2><div class="box admin-only"><div class="lbl">Old Product - Ferot Dibe</div><select id="exOldSel" onchange="onExOldChange();calcExDiff()"></select><div id="exOldInfo"></div><div id="exOldPriceShow" style="font-weight:900;color:#EF4444"></div><div class="lbl">Old Size + Qty</div><div class="size-grid"><div class="size-box">S<input id="exOld_S" type="number" oninput="calcExDiff()"></div><div class="size-box">M<input id="exOld_M" type="number" oninput="calcExDiff()"></div><div class="size-box">L<input id="exOld_L" type="number" oninput="calcExDiff()"></div><div class="size-box">XL<input id="exOld_XL" type="number" oninput="calcExDiff()"></div><div class="size-box">XXL<input id="exOld_XXL" type="number" oninput="calcExDiff()"></div></div><div class="lbl">New Product - Nibe</div><select id="exNewSel" onchange="onExNewChange();calcExDiff()"></select><div id="exNewInfo"></div><div id="exNewPriceShow" style="font-weight:900;color:#10B981"></div><div class="lbl">New Size + Qty</div><div class="size-grid"><div class="size-box">S<input id="exNew_S" type="number" oninput="calcExDiff()"></div><div class="size-box">M<input id="exNew_M" type="number" oninput="calcExDiff()"></div><div class="size-box">L<input id="exNew_L" type="number" oninput="calcExDiff()"></div><div class="size-box">XL<input id="exNew_XL" type="number" oninput="calcExDiff()"></div><div class="size-box">XXL<input id="exNew_XXL" type="number" oninput="calcExDiff()"></div></div><div class="box" style="background:#FEF3C7;border-color:#F59E0B"><b>💰 TAKAR DIFFERENCE</b><div id="exDiffShow" style="font-weight:900;font-size:17px;margin-top:4px">Old 0 Tk - New 0 Tk = Difference 0 Tk</div><div class="lbl">Difference Type</div><select id="exDiffType" onchange="calcExDiff()"><option value="auto">Auto - Hisab Onujayi</option><option value="customer_pay">Customer Dibe (Extra Nibo)</option><option value="shop_refund">Dukan Ferot Dibe</option><option value="no_diff">Kono Difference Nai / Free Exchange</option></select><div class="lbl">Difference Taka *</div><input id="exExtra" type="number" value="0" placeholder="Difference Taka"><div id="exDiffNote" style="font-weight:800;font-size:14px"></div></div><input id="exDate" type="date"><input id="exReason" placeholder="Reason *"><button class="btn" style="background:#111" onclick="doExchange()">Exchange Confirm</button></div><div class="box"><b>Exchange History</b><div id="exHist"></div></div></div>
-
 <div id="p-settings" class="page"><button class="back" onclick="goDash()">Back</button><div class="bismillah-small">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>Settings + PIN + Auto Backup</h2><div class="box"><b>🔥 Firebase Online Storage</b><div id="firebaseStatus2">Checking...</div><button class="btn" style="background:#111" onclick="syncFirebaseNow()">🔥 Firebase Sync Now</button><button class="btn" style="background:#111" onclick="forceLoadFromFirebase()">🔥 Firebase Theke Data Ano</button><p>PC te add korle mobile e auto asbe. 15 sec por por auto sync hobe.</p></div><div class="box admin-only"><b>V38 PIN Change</b><input id="oldPin" type="password" placeholder="Purano PIN"><input id="newPin" type="password" placeholder="Notun PIN"><input id="newPin2" type="password" placeholder="Notun PIN Abar"><div id="pinMsg"></div><button class="btn" style="background:#111" onclick="changePin()">PIN Change Korbo</button><button class="btn" style="background:#EF4444" onclick="resetPin()">PIN Reset Koro</button></div><div class="box admin-only"><b>AUTO BACKUP - elmanor.house@gmail.com</b><div id="autoSendMsg"></div><div id="autoSendMsg2"></div><button class="btn" style="background:#111" onclick="autoSendBackup()">AUTO SEND BACKUP NOW</button><button class="btn xlsx" onclick="exportFullXLSX()">Download FULL XLSX Backup</button><button class="btn" style="background:#111" onclick="exportData()">Download JSON Backup File</button><button class="btn" style="background:#111" onclick="sendBackupEmail()">Gmail Khulo - Manual Pathao</button><button class="btn" style="background:#111" onclick="importData()">Import JSON Backup</button><button class="btn" style="background:#EF4444" onclick="clearAll()">Clear All Again</button></div><div class="box"><span id="settingsRole"></span><div id="pinBox"></div></div></div>
-
 <script>
 window.onerror=function(m){alert('Error: '+m);};
 var SIZES=['S','M','L','XL','XXL'];
@@ -108,7 +114,6 @@ function ensureSize(p){if(!p.sizes)p.sizes={S:0,M:0,L:0,XL:0,XXL:0};SIZES.forEac
 function sumSizes(p){var s=0;SIZES.forEach(function(sz){s+=p.sizes[sz]||0;});return s;}
 function getVal(id){var el=document.getElementById(id);return el?parseInt(el.value)||0:0;}
 function reqDR(d,r){if(!d){alert('Date dao');return false;}if(!r||!r.trim()){alert('Reason dao');return false;}return true;}
-/* === KEYBOARD FIX V2 - NO FREEZE === */
 var kbOpen=false;
 function fixVH(){try{if(window.visualViewport){document.documentElement.style.setProperty('--vh',window.visualViewport.height+'px');}}catch(e){}}
 if(window.visualViewport){window.visualViewport.addEventListener('resize',fixVH);}
@@ -117,7 +122,6 @@ function showKBBar(){var b=document.getElementById('kbBar');if(b)b.style.display
 document.addEventListener('keydown',function(e){if(e.key==='Enter'){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA')){e.preventDefault();hideKB();}}if(e.key==='Escape'){hideKB();}});
 document.addEventListener('focusin',function(e){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA')){kbOpen=true;showKBBar();fixVH();setTimeout(function(){try{t.scrollIntoView({block:'center',behavior:'smooth'});}catch(err){}},300);}});
 document.addEventListener('focusout',function(e){setTimeout(function(){var ae=document.activeElement;if(!ae||(ae.tagName!=='INPUT'&&ae.tagName!=='TEXTAREA')){var kb=document.getElementById('kbBar');if(kb)kb.style.display='none';kbOpen=false;fixVH();}},200);});
-/* === REFRESH FIX === */
 function savePage(page){try{localStorage.setItem('manor_last_page',page||'dash');}catch(e){}}
 function getLastPage(){try{return localStorage.getItem('manor_last_page')||'dash';}catch(e){return 'dash';}}
 var DB_URL="https://manor-e23d6-default-rtdb.firebaseio.com/manor_v38.json";
